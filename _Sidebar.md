@@ -1,3 +1,2 @@
-- Entry 1
-- Entry 2
-    - Entry 3
+- [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
+    - [Mekanism](https://github.com/NillerMedDild/Enigmatica6/wiki/Mekanism)
