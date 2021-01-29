@@ -1,3 +1,4 @@
+![Enigmatica 6 Logo](https://user-images.githubusercontent.com/21295394/106332973-0c843f80-6288-11eb-8711-a4d9cd12866f.png)
 - [Home](https://github.com/NillerMedDild/Enigmatica6/wiki)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
     - [Mekanism](https://github.com/NillerMedDild/Enigmatica6/wiki/Mekanism)
