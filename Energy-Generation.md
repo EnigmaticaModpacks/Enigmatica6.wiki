@@ -1,0 +1,1 @@
+We've tweaked the numbers for various Energy Generators, in an attempt to make the pack at least somewhat balanced.
