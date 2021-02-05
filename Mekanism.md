@@ -1,14 +1,15 @@
 We've nerfed Mekanism Energy generation quite a bit to make it's advantage over other mods smaller.
 
+We implemented the changes in this Pull Request: https://github.com/NillerMedDild/Enigmatica6/pull/1125
 
 ***
 
-## Developer Notes
+# Developer Notes
 
 
-### Ethylene
+## Ethylene
 
-TL;DR: Energy and Time cost to produce Ethylene Increased
+**TL;DR: Energy and Time cost to produce Ethylene Increased**
 
 These values end up allowing a single PRC producing Ethylene at top speed to consistently produce up to 3.2k rf/t in the Gas Burning Generator. This is with fully upgraded machines. starting off, the rates will be much slower/lower.
 
@@ -16,7 +17,7 @@ The rate of production is slowed substantially, meaning that the PRC is only cap
 
 The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce and burns for about 5.6k rf/t
 
-### Fission/Fusion
+## Fission/Fusion
 
 Energy per mb of Steam reduced.  This has a heavy impact on fission burn rate, as less steam is produced, and therefore less water is recycled. Reactors will explode if they're running near their previous limits and do not have appropriate safety measures in place.
 
@@ -33,6 +34,6 @@ Of course, Fusion can still go a lot higher than this by pumping in D-T fuel. On
 As a further addition, this all also means the minimum injection rates for self sustaining fusion is much higher. 14 for air cooled and 26 for water cooled. So even getting things started is a fair bit more costly. All numbers above were taken at 98 injection rate.
 
 
-### Wind Generator
+## Wind Generator
 
 Max Output reduced, but effective range of the generator has been narrowed. Meaning they no longer need to be at y256 for maximum output. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes.
