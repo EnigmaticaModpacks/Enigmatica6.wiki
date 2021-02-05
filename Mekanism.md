@@ -1,11 +1,22 @@
 We've nerfed Mekanism Energy generation quite a bit to make it's advantage over other mods smaller.
 
-### Developer Notes:
-> Wind Generator:
 
-Max Output reduced, but effective range of the generator has been narrowed. Meaning they no longer need to be at y256 for maximum output. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes.
+***
 
-Fission/Fusion:
+## Developer Notes
+
+
+### Ethylene
+
+TL;DR: Energy and Time cost to produce Ethylene Increased
+
+These values end up allowing a single PRC producing Ethylene at top speed to consistently produce up to 3.2k rf/t in the Gas Burning Generator. This is with fully upgraded machines. starting off, the rates will be much slower/lower.
+
+The rate of production is slowed substantially, meaning that the PRC is only capable of producing enough to keep a GBG running at 0.5 mb/t. This gives nice consistent power while allowing ethylene to serve as a dense power storage medium since it still holds the same amount of energy and has the same high burn rate potential.
+
+The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce and burns for about 5.6k rf/t
+
+### Fission/Fusion
 
 Energy per mb of Steam reduced.  This has a heavy impact on fission burn rate, as less steam is produced, and therefore less water is recycled. Reactors will explode if they're running near their previous limits and do not have appropriate safety measures in place.
 
@@ -20,3 +31,8 @@ Water cooled drops to a max of 265k rf/t passively and generates enough steam to
 Of course, Fusion can still go a lot higher than this by pumping in D-T fuel. One Chemical Infuser making D-T as fast as it can (burning 204krf/t) was enough to create more steam than that max sized turbine can handle, bringing the previous 3.18 m rf/t up to over 8.82 m rf/t. So if people do want to get crazy still, they can, but it requires heavier infrastructure to do so.
 
 As a further addition, this all also means the minimum injection rates for self sustaining fusion is much higher. 14 for air cooled and 26 for water cooled. So even getting things started is a fair bit more costly. All numbers above were taken at 98 injection rate.
+
+
+### Wind Generator
+
+Max Output reduced, but effective range of the generator has been narrowed. Meaning they no longer need to be at y256 for maximum output. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes.
