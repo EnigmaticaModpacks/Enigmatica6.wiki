@@ -11,23 +11,23 @@ We implemented the changes in this Pull Request: https://github.com/NillerMedDil
 
 **TL;DR: Energy and Time cost to produce Ethylene Increased**
 
-These values end up allowing a single PRC producing Ethylene at top speed to consistently produce up to 3.2k rf/t in the Gas Burning Generator. This is with fully upgraded machines. starting off, the rates will be much slower/lower.
+These values end up allowing a single PRC producing Ethylene at top speed to consistently produce up to 3.2k rf/t in the Gas Burning Generator. This is with fully upgraded machines. Starting off the rates will be much slower/lower.
 
-The rate of production is slowed substantially, meaning that the PRC is only capable of producing enough to keep a GBG running at 0.5 mb/t. This gives nice consistent power while allowing ethylene to serve as a dense power storage medium since it still holds the same amount of energy and has the same high burn rate potential.
+The rate of production is slowed substantially, meaning that the PRC is only capable of producing enough to keep a GBG running at 0.5 mb/t. This gives nice consistent power while allowing ethylene to serve as a dense power storage medium. It still retains it's high burn rate if enough can be supplied, up to ~70k rf/t.
 
-The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce and burns for about 5.6k rf/t
+The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce per PRC and burns for about 5.6k rf/t if burned as quickly as it is produced.
 
 ## Fission/Fusion
 
-Energy per mb of Steam reduced.  This has a heavy impact on fission burn rate, as less steam is produced, and therefore less water is recycled. Reactors will explode if they're running near their previous limits and do not have appropriate safety measures in place.
+Energy per mb of Steam is reduced.  This has a heavy impact on fission burn rate. Since less steam is produced, less water is recycled for cooling. Reactors will explode if they're running near their previous limits and do not have appropriate safety measures in place.
 
 For instance, with the default configs, the basic fission reactor and turbine we provide in schematics produces 570k rf/t and can run at a burn rate of 20mb/t. It now runs stable at around 4mb/t and produces 114k rf/t. That's a pretty good step up from Powah reactors still, but a bit more in line.
 
-Waste Decay Rate increased, ultimately just meaning that fewer barrels are required in the world to handle dissipating the waste from a larger reactor. Helpful for those looking to build a permanent power infrastructure based on fission.
+Waste Decay Rate increased, ultimately just meaning that fewer barrels are required in the world to handle dissipating the waste from a larger reactor. This should be helpful for those looking to build a permanent power infrastructure based on fission. 
 
 Fusion similarly sees a big hit from the steam change as well as a reduction in it's base power by a factor of 10. An air cooled fusion reactor goes from generating 97 million rf/t to 1 million rf/t.
 
-Water cooled drops to a max of 265k rf/t passively and generates enough steam to run a single max sized turbine at about 40% flow rate, generating another 3.18 million RF/t
+Water cooled drops to a max of 265k rf/t passively and generates enough steam to run a single max sized turbine at about 40% flow rate, generating another 3.18 million RF/t.
 
 Of course, Fusion can still go a lot higher than this by pumping in D-T fuel. One Chemical Infuser making D-T as fast as it can (burning 204krf/t) was enough to create more steam than that max sized turbine can handle, bringing the previous 3.18 m rf/t up to over 8.82 m rf/t. So if people do want to get crazy still, they can, but it requires heavier infrastructure to do so.
 
