@@ -2,3 +2,5 @@
 - [Home](https://github.com/NillerMedDild/Enigmatica6/wiki)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
     - [Mekanism](https://github.com/NillerMedDild/Enigmatica6/wiki/Mekanism)
+    - [Powah](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah)
+
