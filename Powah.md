@@ -28,7 +28,7 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Nitro        | 1800 | 2000 | 3000        | 4000      | 8470.0         |
 
 
-# Solar Panels
+## Solar Panels
 Due to the simplicity of running Solar, these are being brought a little lower. Like Thermo, the low end has been raised to make the entry level more useful, while the top tier has been reduced.
 
 | Basic    | 220 |
@@ -39,7 +39,7 @@ Due to the simplicity of running Solar, these are being brought a little lower. 
 | Spirited | 620 |
 | Nitro    | 720 |
 
-# Magmators and Furnators
+## Magmators and Furnators
 No changes. These can be considered burst power sources as a single piece of fuel is always worth the same amount of energy. Higher tiers simply burn it faster with no efficiency gains or losses.
 
 
