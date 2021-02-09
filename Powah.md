@@ -35,7 +35,7 @@ In terms of RF generation, the low end has been boosted while the high end has b
 ## Solar Panels
 Due to the simplicity of running Solar, these are being brought a little lower. Like Thermo, the low end has been raised to make the entry level more useful, while the top tier has been reduced.
 
-| | Rate (FE/t)|
+| Tier | Rate (FE/t)|
 |----------|-----|
 | Basic    | 220 |
 | Hardened | 320 |
