@@ -20,7 +20,6 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Spirited     | 87     | 104.4  | 243.6         | 696         | 7400         |
 | Nitro        | 180     | 200  | 300         | 400         | 8470         |
 | IC Cooled | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
-|--------------|--------|--------|---------------|-------------|----------------|
 | Basic        | 642.0  | 770.4  | 1797.7        | 5136.2      | 3120         |
 | Hardened     | 720.9  | 865.0  | 2018.4        | 5766.9      | 4190         |
 | Blazing      | 822.2  | 986.7  | 2302.3        | 6577.9      | 5260         |
