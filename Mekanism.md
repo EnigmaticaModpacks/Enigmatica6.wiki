@@ -37,6 +37,12 @@ Of course, Fusion can still go a lot higher than this by pumping in D-T fuel. On
 
 As a further addition, this all also means the minimum injection rates for self sustaining fusion is much higher. 14 for air cooled and 26 for water cooled. So even getting things started is a fair bit more costly. All numbers above were taken at 98 injection rate.
 
+### Fission
+
+|                               | Output per 1000 mb (FE) | Rate (FE/t) |
+|-------------------------------|-------------------------|-------------|
+| Basic Fission + Basic Turbine | 28,437,500              | 570,910     |
+
 
 ## Wind Generator
 
