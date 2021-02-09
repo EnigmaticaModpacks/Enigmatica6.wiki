@@ -56,7 +56,6 @@ These have been given a 50% boost in overall production value. The inclusion of 
 | Powah Reactor (Niotic)   | Uraninite | 147,343,750          | 0.0398           | 4050             | 29   | 63,352.09              |
 | Powah Reactor (Spirited) | Uraninite | 184,375,000          | 0.0448           | 5700             | 29   | 89,162.20              |
 | Powah Reactor (Nitro)    | Uraninite | 235,781,250          | 0.0497           | 8100             | 29   | 126,704.18             |
-|                          |           |                      |                  |                  |      |                        |
 | I-C Honey Cooled         |           |                      |                  |                  |      |                        |
 | Powah Reactor (Basic)    | Uraninite | 46,250,000           | 0.0189           | 600              | 22   | 9,431.48               |
 | Powah Reactor (Hardened) | Uraninite | 80,937,500           | 0.0226           | 1260             | 22   | 19,806.11              |
@@ -64,7 +63,6 @@ These have been given a 50% boost in overall production value. The inclusion of 
 | Powah Reactor (Niotic)   | Uraninite | 195,156,250          | 0.0302           | 4050             | 22   | 63,662.48              |
 | Powah Reactor (Spirited) | Uraninite | 244,218,750          | 0.034            | 5700             | 22   | 89,599.05              |
 | Powah Reactor (Nitro)    | Uraninite | 312,343,750          | 0.0377           | 8100             | 22   | 127,324.97             |
-|                          |           |                      |                  |                  |      |                        |
 | Ether Gas Cooled         |           |                      |                  |                  |      |                        |
 | Powah Reactor (Basic)    | Uraninite | 112,812,500          | 0.0077           | 600              | 9    | 9,516.88               |
 | Powah Reactor (Hardened) | Uraninite | 199,687,500          | 0.0093           | 1260             | 9    | 19,985.44              |
