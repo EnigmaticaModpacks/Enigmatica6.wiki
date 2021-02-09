@@ -17,7 +17,7 @@ The rate of production is slowed substantially, meaning that the PRC is only cap
 
 The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce per PRC and burns for about 5.6k rf/t if burned as quickly as it is produced.
 
-|                       | Output per 1000 mb (MFE) | Burst Rate (FE/t) | Averate Rate Per PRC (FE/t) | Averate Cost to Produce (FE/t) | Net Rate (FE/t) |
+|                       | Output per 1000 mb (MFE) | Burst Rate (FE/t) | Average Rate Per PRC (FE/t) | Average Cost to Produce (FE/t) | Net Rate (FE/t) |
 |-----------------------|--------------------------|-------------------|-----------------------------|-------------------------|----------|
 | Gas Burning Generator | 11,260,000               | 72,190            | 5,600                       | 2,400                   | 3,200    |
 
