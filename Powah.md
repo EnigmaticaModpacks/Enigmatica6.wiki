@@ -1,17 +1,26 @@
-# Powah
+We've nerfed Powah's passive enery generation while buffing Reactor energy generation quite a bit make them more appealing.
+
+We implemented the changes in this Pull Request: https://github.com/NillerMedDild/Enigmatica6/pull/1248
+
+***
+
+# Developer Notes
+
+
+## Powah
 The Starter tier of every machine has been removed.
 
 Most recipes are now direct crafts, rather than tiered crafts, greatly reducing the cost of various generators. This goes hand in hand with an overall reduction in output of the more passive generators, such as solar. 
 
 An upgrade path still exists, allowing the player to take an old generator and insert new components into it, bringing it up to a higher tier. Any tier can be changed to any other tier. 
 
-## Thermo Generators
+### Thermo Generators
 
 Heat Sources have seen an overall reduction in efficiency while a new coolant has been introduced that's better than water. 
 
 In terms of RF generation, the low end has been boosted while the high end has been nerfed as shown below. 
 
-### Water Cooled
+#### Water Cooled
 | Tier | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
 |--------------|--------|--------|---------------|-------------|----------------|
 | Basic        | 57     | 68.4   | 159.6         | 456         | 3120         |
@@ -21,7 +30,7 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Spirited     | 87     | 104.4  | 243.6         | 696         | 7400         |
 | Nitro        | 180     | 200  | 300         | 400         | 8470         |
 
-### I-C Cooled
+#### I-C Cooled
 | Tier | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
 |--------------|--------|--------|---------------|-------------|----------------|
 | Basic        | 642.0  | 770.4  | 1797.7        | 5136.2      | 3120         |
@@ -32,7 +41,7 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Nitro        | 1800 | 2000 | 3000        | 4000      | 8470         |
 
 
-## Solar Panels
+### Solar Panels
 Due to the simplicity of running Solar, these are being brought a little lower. Like Thermo, the low end has been raised to make the entry level more useful, while the top tier has been reduced.
 
 | Tier | Rate (FE/t)|
@@ -44,14 +53,14 @@ Due to the simplicity of running Solar, these are being brought a little lower. 
 | Spirited | 620 |
 | Nitro    | 720 |
 
-## Magmators and Furnators
+### Magmators and Furnators
 No changes. These can be considered burst power sources as a single piece of fuel is always worth the same amount of energy. Higher tiers simply burn it faster with no efficiency gains or losses.
 
 
-## Reactors
+### Reactors
 These have been given a 50% boost in overall production value. The inclusion of better coolants also allows them to run much more efficiently, stretching fuel even further. Do note that these values are approximate as Powah Reactors naturally fluctuate over time, largely depending on how much fuel is left in the tank. Maximum output is achieved only when the tank is full (1000mb). A single piece of fuel is worth 100mb, so the generation rate will fluctuate as the tank goes up and down between 900 and 1000. These numbers assume the use of Redstone, Carbon, and Dry Ice to augment the reactor.
 
-### Water Cooled
+#### Water Cooled
 | Tier     | Output Per Fuel (FE) | Burn Rate (mb/t) | Temp | Generation Rate (FE/t) |
 |----------|----------------------|------------------|------|------------------------|
 | Basic    | 34,843,750           | 0.0249           | 29   | 9,385.50               |
@@ -61,7 +70,7 @@ These have been given a 50% boost in overall production value. The inclusion of 
 | Spirited | 184,375,000          | 0.0448           | 29   | 89,162.20              |
 | Nitro    | 235,781,250          | 0.0497           | 29   | 126,704.18             |
 
-### I-C Honey Cooled
+#### I-C Honey Cooled
 | Tier     | Output Per Fuel (FE) | Burn Rate (mb/t) | Temp | Generation Rate (FE/t) |
 |----------|----------------------|------------------|------|------------------------|
 | Basic    | 46,250,000           | 0.0189           | 22   | 9,431.48               |
@@ -71,7 +80,7 @@ These have been given a 50% boost in overall production value. The inclusion of 
 | Spirited | 244,218,750          | 0.034            | 22   | 89,599.05              |
 | Nitro    | 312,343,750          | 0.0377           | 22   | 127,324.97             |
 
-### Ether Gas Cooled
+#### Ether Gas Cooled
 | Tier     | Output Per Fuel (FE) | Burn Rate (mb/t) | Temp | Generation Rate (FE/t) |
 |----------|----------------------|------------------|------|------------------------|
 | Basic    | 112,812,500          | 0.0077           | 9    | 9,516.88               |
