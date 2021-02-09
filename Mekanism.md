@@ -44,6 +44,16 @@ As a further addition, this all also means the minimum injection rates for self 
 | Basic Fission + Basic Turbine | 28,437,500              | 570,910     |
 
 
-## Wind Generator
+## Wind and Solar
 
-Max Output reduced, but effective range of the generator has been narrowed. Meaning they no longer need to be at y256 for maximum output. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes.
+The Wind Generator has had it's max output reduced, but the effective range of generation has been narrowed. This means that max output is achieved at y90 instead of y256. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes. Note that the y-level is calculated at the turbine of the Wind Generator.
+
+Solar is untouched and roughly in line with wind, other than the fact it doesn't produce at night. 
+
+| Generator                | Rate (FE/t) |
+|--------------------------|-------------|
+| Wind Generator (y40)     | 24          |
+| Wind Generator (y60)     | 72          |
+| Wind Generator (y90)     | 120         |
+| Solar Generator          | 21.8        |
+| Advanced Solar Generator | 130.8       |
