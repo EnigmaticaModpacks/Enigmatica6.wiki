@@ -11,7 +11,8 @@ Heat Sources have seen an overall reduction in efficiency while a new coolant ha
 
 In terms of RF generation, the low end has been boosted while the high end has been nerfed as shown below. 
 
-| Water Cooled | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
+### Water Cooled
+| Tier | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
 |--------------|--------|--------|---------------|-------------|----------------|
 | Basic        | 57     | 68.4   | 159.6         | 456         | 3120         |
 | Hardened     | 64     | 76.8   | 179.2         | 512         | 4190         |
@@ -19,7 +20,10 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Niotic       | 80     | 96     | 224           | 640         | 6330         |
 | Spirited     | 87     | 104.4  | 243.6         | 696         | 7400         |
 | Nitro        | 180     | 200  | 300         | 400         | 8470         |
-| IC Cooled | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
+
+### I-C Cooled
+| Tier | Lava   | Magma  | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
+|--------------|--------|--------|---------------|-------------|----------------|
 | Basic        | 642.0  | 770.4  | 1797.7        | 5136.2      | 3120         |
 | Hardened     | 720.9  | 865.0  | 2018.4        | 5766.9      | 4190         |
 | Blazing      | 822.2  | 986.7  | 2302.3        | 6577.9      | 5260         |
