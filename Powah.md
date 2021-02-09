@@ -6,8 +6,6 @@ We implemented the changes in this Pull Request: https://github.com/NillerMedDil
 
 # Developer Notes
 
-
-## Powah
 The Starter tier of every machine has been removed.
 
 Most recipes are now direct crafts, rather than tiered crafts, greatly reducing the cost of various generators. This goes hand in hand with an overall reduction in output of the more passive generators, such as solar. 
