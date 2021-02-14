@@ -1,6 +1,8 @@
 We've nerfed Mekanism Energy generation quite a bit to make it's advantage over other mods smaller.
 
-We implemented the changes in this Pull Request: https://github.com/NillerMedDild/Enigmatica6/pull/1125
+We implemented these changes in these Pull Requests: 
+* https://github.com/NillerMedDild/Enigmatica6/pull/1125
+* https://github.com/NillerMedDild/Enigmatica6/pull/1312
 
 ***
 
