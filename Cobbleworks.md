@@ -1,4 +1,4 @@
-World Generation is highly customized in Enigmatica and as a result not all stone types are available in world. To compensate, [CobbleGenRandomizer](https://www.curseforge.com/minecraft/mc-mods/cobblegenrandomizer) is used both facilitate obtaining them.
+World Generation is highly customized in Enigmatica and as a result not all stone types are available in world. To compensate, [CobbleGenRandomizer](https://www.curseforge.com/minecraft/mc-mods/cobblegenrandomizer) is used to facilitate obtaining them.
 
 This is done with four new types of stone gen. 
 1. Random Cobble Generator
