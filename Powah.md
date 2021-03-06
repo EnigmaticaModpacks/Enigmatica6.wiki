@@ -38,7 +38,7 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Thermo Gen (Spirited) | 967  | 1160  | 1644          | 2127        | 3699                  |
 | Thermo Gen (Nitro)    | 1024 | 1229  | 1740          | 2252        | 4019                  |
 
-### I-C Cooled
+### I-C Honey Cooled
 | Tier                  | Lava | Magma | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
 |-----------------------|------|-------|---------------|-------------|-----------------------|
 | Thermo Gen (Basic)    | 1319 | 1583  | 1847          | 2902        | 2419                  |
