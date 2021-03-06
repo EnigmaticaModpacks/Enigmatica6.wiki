@@ -28,6 +28,17 @@ In terms of RF generation, the low end has been boosted while the high end has b
 | Thermo Gen (Spirited) | 170  | 204   | 238           | 374         | 3699                  |
 | Thermo Gen (Nitro)    | 180  | 216   | 252           | 396         | 4019                  |
 
+
+### Liquid Starlight Cooled
+| Tier                  | Lava | Magma | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
+|-----------------------|------|-------|---------------|-------------|-----------------------|
+| Thermo Gen (Hardened) | 796  | 956   | 1354          | 1752        | 2739                  |
+| Thermo Gen (Blazing)  | 853  | 1024  | 1450          | 1877        | 3059                  |
+| Thermo Gen (Niotic)   | 910  | 1092  | 1547          | 2002        | 3379                  |
+| Thermo Gen (Spirited) | 967  | 1160  | 1644          | 2127        | 3699                  |
+| Thermo Gen (Nitro)    | 1024 | 1229  | 1740          | 2252        | 4019                  |
+|                       | 1024 | 1229  | 1740          | 2252        | 4019                  |
+
 ### I-C Cooled
 | Tier                  | Lava | Magma | Blazing Block | Nitro Block | Extraction Cap (FE/t) |
 |-----------------------|------|-------|---------------|-------------|-----------------------|
