@@ -23,7 +23,7 @@ Lapidary Dynamos have had their total output increased by 40x over default value
 
 Metals are first converted to coins in a Multi-Servo Press and then fed into the Numismatic Dynamo to produce energy. Like the Lapidary Dynamo, this has been given a 40x multiplier on output FE.
 
-### Rates
+## Rates
 Exact values for all fuels may be obtained from JEI. Simply look at 'Uses' for each dynamo to find a suitable fuel. The number shown here is the total FE generated per unit of fuel at 100% efficiency. 
 
 ## Augments and Integral Components
