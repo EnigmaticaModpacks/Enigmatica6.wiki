@@ -4,23 +4,18 @@ Some of Thermal Expansion's Dynamos have been given a significant boost in terms
 
 
 ### Stirling Dynamo
-
 The entry level dynamo, this burns any furnace fuel. To keep it in line with other furnace type generators, no changes have been made to it's output.
 
 ### Magmatic Dynamo
-
 Another entry level dynamo, this one consumes lava to produce energy. Like the Stirling Dynamo, it's output remains default to avoid power loops. 
 
 ### Compression Dynamo
-
 Capable of burning most liquid fuels in the pack, the Compression Dynamo is a mid tier dynamo. It has been given a 10x modifier over defaults and compatibility has been added for many more fuels at varying rates. 
 
 ### Lapidary Dynamo
-
 Lapidary Dynamos have had their total output increased by 40x over default values. A number of extra fuels have also been added, allowing you to get some extra power from many of the gems that you'll find while mining. 
 
 ### Numismatic Dynamo
-
 Metals are first converted to coins in a Multi-Servo Press and then fed into the Numismatic Dynamo to produce energy. Like the Lapidary Dynamo, this has been given a 40x multiplier on output FE.
 
 ## Rates
