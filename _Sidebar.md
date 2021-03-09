@@ -2,6 +2,7 @@
 - [Home](https://github.com/NillerMedDild/Enigmatica6/wiki)
 - [Cobbleworks](https://github.com/NillerMedDild/Enigmatica6/wiki/Cobbleworks)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
+    - [Immersive Engineering](https://github.com/NillerMedDild/Enigmatica6/wiki/Immersive-Engineering)
     - [Mekanism](https://github.com/NillerMedDild/Enigmatica6/wiki/Mekanism)
     - [Powah](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah)
 
