@@ -32,7 +32,7 @@ For instance, with the default configs, the basic fission reactor and turbine we
 
 Waste Decay Rate substantially increased, ultimately just meaning that fewer barrels are required in the world to handle dissipating the waste from a larger reactor. This should be helpful for those looking to build a permanent power infrastructure based on fission. 
 
-Fusion similarly sees a big hit from the steam change as well as a reduction in it's base power by a factor of 10. Passive generation is also disabled, meaning a turbine is required to get any energy out of Fusion.
+Fusion similarly sees a big hit from the steam change as well as a reduction in it's base power by a factor of 10. Passive generation is also significantly reduced, meaning a turbine is required to get the most energy out of Fusion.
 
 Water cooled fusion generates enough steam to run a single max sized turbine at about 40% flow rate, generating another 3.18 million RF/t.
 
