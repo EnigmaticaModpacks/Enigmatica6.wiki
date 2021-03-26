@@ -47,6 +47,33 @@ As a further addition, this all also means the minimum injection rates for self 
 | Basic Fission + Basic Turbine | 28,437,500              | 570,910     |
 
 
+### Turbine Details
+
+#### Optimized for Power Production
+
+| Width | Height | Casing | Structural Glass | Rotors | Dispersers | Vents | Condensers | Steam Max Flow (mB/t) | Power Production (FE/t) |
+|-------|--------|--------|------------------|--------|------------|-------|------------|-----------------------|-------------------------|
+| 5     | 9      | 69     | 48               | 4      | 8          | 45    | 16         | 1,024,000             | 1,462,857,142,857       |
+| 7     | 13     | 117    | 120              | 6      | 24         | 125   | 97         | 4,000,000             | 8,571,428,571,429       |
+| 9     | 17     | 173    | 224              | 8      | 48         | 245   | 290        | 7,840,000             | 22,400,000,000,000      |
+| 11    | 18     | 225    | 324              | 9      | 80         | 333   | 481        | 10,656,000            | 34,251,428,571,429      |
+| 13    | 18     | 281    | 396              | 9      | 120        | 429   | 721        | 13,728,000            | 44,125,714,285,714      |
+| 15    | 18     | 345    | 520              | 10     | 168        | 481   | 840        | 15,392,000            | 54,971,428,571,429      |
+| 17    | 18     | 417    | 600              | 10     | 224        | 585   | 1120       | 18,720,000            | 66,857,142,857,143      |
+
+#### Optimized for Steam Production
+
+| Width | Height | Casing | Structural Glass | Rotors | Dispersers | Vents | Condensers | Steam Max Flow (mB/t) | Power Production (FE/t) |
+|-------|--------|--------|------------------|--------|------------|-------|------------|-----------------------|-------------------------|
+| 5     | 9      | 69     | 48               | 4      | 8          | 45    | 16         | 1,024,000             | 1,462,857,142,857       |
+| 7     | 13     | 117    | 60               | 3      | 24         | 185   | 173        | 4,515,840             | 4,838,400,000,000       |
+| 9     | 17     | 173    | 84               | 3      | 48         | 385   | 537        | 12,320,000            | 13,200,000,000,000      |
+| 11    | 18     | 225    | 108              | 3      | 80         | 549   | 970        | 17,568,000            | 18,822,857,142,857      |
+| 13    | 18     | 281    | 132              | 3      | 120        | 693   | 1450       | 22,176,000            | 23,760,000,000,000      |
+| 15    | 18     | 345    | 104              | 2      | 168        | 897   | 2196       | 28,704,000            | 20,502,857,142,857      |
+| 17    | 18     | 417    | 120              | 2      | 224        | 1065  | 2924       | 34,080,000            | 24,342,857,142,857      |
+
+
 ## Wind and Solar
 
 The Wind Generator has had it's max output reduced, but the effective range of generation has been narrowed. This means that max output is achieved at y90 instead of y256. Overall, this is a buff at sea level and promotes placing them at more reasonable altitudes. Note that the y-level is calculated at the turbine of the Wind Generator.
