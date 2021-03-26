@@ -50,6 +50,10 @@ As a further addition, this all also means the minimum injection rates for self 
 ### Turbine Details
 #### (Credits: Telemenar)
 
+The following tables attempt to lay out the most efficient path to building turbines at a given size. The first aims to produce as much power as possible from incoming steam. These would be best used with Fusion or with a low burn rate Fission reactor to get the most out of them. 
+
+The second table attempts to move as much steam as possible in order to maximize the cooling going back to the source of steam. They are best used for running a hot Fission reactor in order to produce byproducts as quickly as possible, for instance in generating Anti-Matter. Of course, a good source of power will still be needed to keep the conversion of Polonium to Anti-Matter moving at a matching rate. 
+
 #### Optimized for Power Production
 
 | Width | Height | Casing | Structural Glass | Rotors | Dispersers | Vents | Condensers | Steam Max Flow (mB/t) | Power Production (FE/t) |
