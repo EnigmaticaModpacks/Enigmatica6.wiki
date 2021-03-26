@@ -47,7 +47,8 @@ As a further addition, this all also means the minimum injection rates for self 
 | Basic Fission + Basic Turbine | 28,437,500              | 570,910     |
 
 
-### Turbine Details (Credits: Telemenar)
+### Turbine Details
+#### (Credits: Telemenar)
 
 #### Optimized for Power Production
 
