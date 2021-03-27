@@ -44,7 +44,7 @@ So the Redstone signal strength equals two times the pressure in the tube this m
 
 ![2021-03-27_15 39 07](https://user-images.githubusercontent.com/9543430/112732871-fd7dde80-8f12-11eb-9891-71cda93adeef.png)
 
-This little loop, will result in the Compressor getting a Redstone signal just as the tube reaches 4.5 bar, which is more than sufficient for any early crafting. 
+This little loop will result in the Compressor getting a Redstone signal just as the tube reaches 4.5 bar, which is more than sufficient for any early crafting. 
 
 The final step is to ensure the Compressor is set to be enabled only without a Redstone signal. Set it to "Enable on Low Signal" in the GUI.
 
