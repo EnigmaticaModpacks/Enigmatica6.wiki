@@ -7,6 +7,8 @@
     - [Powah](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah)
     - [Thermal Expansion](https://github.com/NillerMedDild/Enigmatica6/wiki/Thermal-Expansion)
 - [How To](https://github.com/NillerMedDild/Enigmatica6/wiki/How-To)
+    - [PneumaticCraft: Safe Compressor Usage](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage)
+
 
 
 
