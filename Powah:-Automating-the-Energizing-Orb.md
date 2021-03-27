@@ -6,7 +6,7 @@ The question comes up regularly on how to automate this simply. Let's go over a 
 
 There's no reason to wait on getting into Powah. It's available early on and even the basic Reactors represent an enormous amount of power. But one may not have all the infrastructure in place to automate this with something like Refined Storage, do let's just do some 'manual' batch crafting instead. The idea here is to be able to dump a lot of ingredients into a chest and walk away while things process. Pretty Pipes has a few features that will make this. 
 
-What we need:
+#### What we need:
 * The Energizing Orb itself
 * At least one Energizing Rod (feel free to make more, they will not go to waste!)
 * Two chests or other inventories to act as input and output
@@ -46,7 +46,7 @@ Batch Crafting is pretty decent, but we can do better. Requesting these items on
 
 That's the entire system, but as before, there's a bit more going on under the hood. Let's have a look. 
 
-What we need:
+#### What we need:
 * One Refined Storage System ready for Auto Crafting
 * One RS Crafter
 * One RS Interface
@@ -72,7 +72,7 @@ These are obviously not your only options, but they are among the simplest. You 
 
 Here we replace the entire Pretty Pipes portion of the previous automation with Industrial Foregoing Conveyor belts. 
 
-What we need:
+#### What we need:
 * Three Conveyor Belts
 * One Extraction Conveyor Upgrade
 * One Insertion Conveyor Upgrade
