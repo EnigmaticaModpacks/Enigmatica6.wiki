@@ -22,7 +22,7 @@ Here we can see the Interfaces; one in input mode (right) and one in output mode
 
 ## Compressing Air and Basic Control
 
-The Compressor itself is a simple machine that accepts any Furnace Fuel (except buckets of lava) to produce air. By default, it will simply run until it expends all of it's fuel or until it bursts, whichever comes first. 
+The Compressor itself is a simple machine that accepts any Furnace Fuel (except buckets of fuel such as lava or LPG) to produce air. By default, it will simply run until it expends all of it's fuel or until it bursts, whichever comes first. 
 
 But we don't want that now, do we?
 
