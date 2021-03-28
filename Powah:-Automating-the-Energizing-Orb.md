@@ -48,14 +48,14 @@ That's the entire system, but as before, there's a bit more going on under the h
 
 #### What we need:
 * One Refined Storage System ready for [Auto Crafting](https://refinedmods.com/refined-storage/wiki/getting-started-with-autocrafting.html)
-* One RS Crafter
-* One RS Interface
+* One Refined Storage Crafter
+* One Refined Storage Interface
 * Some Pretty Pipes
 * One High Extraction Module
 * One High Speed Increase Module (optional)
 * One Comparator
 
-First, the Refined Storage Crafter itself has it's Crafting Mode set to "Redstone pulse inserts next set". This allows RS to insert a single set to begin, but only insert the next if the crafter receives a Redstone signal. So if we queue up more than one, it doesn't try to insert all of the items at once. Just one craft, then another with each pulse.
+First, the Refined Storage Crafter itself has it's Crafting Mode set to "Redstone pulse inserts next set". This allows Refined Storage to insert a single set to begin, but only insert the next if the crafter receives a Redstone signal. So if we queue up more than one, it doesn't try to insert all of the items at once. Just one craft, then another with each pulse.
 
 ![2021-03-27_17 28 43](https://user-images.githubusercontent.com/9543430/112735452-76386700-8f22-11eb-80f7-59c4adfcf039.png)
 
