@@ -47,7 +47,7 @@ Batch Crafting is pretty decent, but we can do better. Requesting these items on
 That's the entire system, but as before, there's a bit more going on under the hood. Let's have a look. 
 
 #### What we need:
-* One Refined Storage System ready for Auto Crafting
+* One Refined Storage System ready for [Auto Crafting](https://refinedmods.com/refined-storage/wiki/getting-started-with-autocrafting.html)
 * One RS Crafter
 * One RS Interface
 * Some Pretty Pipes
