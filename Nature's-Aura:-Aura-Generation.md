@@ -44,7 +44,6 @@ Dumb Drones are available quite early with PneumaticCraft and offer a good amoun
 
 Place the harvest drone down on a chest (sneak + right click) to bind it to that chest. It will pull hoes from this inventory which it uses to harvest crops and trees in the area. Be sure to restock the hoes. Place a charging station nearby with a Dispenser upgrade in it to give the Drone a place to recharge; it will seek out these charging stations automatically. Life and Standby Upgrades are recommended. 
 
-
 ![2021-03-28_22 02 32](https://user-images.githubusercontent.com/9543430/112777922-56cc3780-9011-11eb-8c41-898471b04427.png)
 
 
@@ -52,6 +51,9 @@ Place the harvest drone down on a chest (sneak + right click) to bind it to that
 Spell Turrets are pretty flexible tools for automation in Ars Nouveau. A simple spell consisting of **Projectile > Fell > Item Pickup** can be inscribed onto a Spell Turret to quickly chop any trees that grow and deposit the chests in an adjacent chest. These only fire with a Redstone pulse, but a bit of Redstone Dust and a Comparator can be used to detect when a tree grows, as shown below.
 
 ![2021-03-28_22 22 30](https://user-images.githubusercontent.com/9543430/112779176-1cb06500-9014-11eb-824b-6ceb7c022519.png)
+
+See it in action: https://streamable.com/foh8ze
+
 
 
 ## Swamp Homi
