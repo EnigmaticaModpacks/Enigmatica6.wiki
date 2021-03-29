@@ -104,6 +104,9 @@ Lastly, strongly consider an automatic turnoff for this contraption. An Aura Det
 
 ![2021-03-28_22 53 03](https://user-images.githubusercontent.com/9543430/112781204-613dff80-9018-11eb-8080-12ac8abf8692.png)
 
+https://streamable.com/gup5b4
+
+
 
 ## Offshoot Observer
 
