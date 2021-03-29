@@ -32,19 +32,26 @@ These handy machines will chop down entire trees in one operation. They don't re
 
 ![2021-03-28_21 40 24](https://user-images.githubusercontent.com/9543430/112776656-42d30680-900e-11eb-8b55-473cc47980e5.png)
 
+See it in action: https://streamable.com/jur36w
+
+
 
 #### Pedestals with Tree Chopper Upgrades
 They start off a bit slow, but with a little enchanting they can cover a large area and chop everything quickly. They'll also take care of picking up the drops and transferring them to a chest if linked to another Pedestal with an Export Upgrade on it.
 
 ![2021-03-28_21 39 46](https://user-images.githubusercontent.com/9543430/112776720-64cc8900-900e-11eb-8430-281d4d9d2619.png)
 
+See it in action: https://streamable.com/a9vyqu
+
 
 #### PneumaticCraft Harvest Drones
-Dumb Drones are available quite early with PneumaticCraft and offer a good amount of flexibility in builds. In particular Harvest and Collector Drones easily deal with a large area of trees. 
+Dumb Drones are available quite early with PneumaticCraft and offer a good amount of flexibility in builds. In particular Harvest and Collector Drones easily deal with a large area of trees. Of course, this can be greatly improved by programming your own drone!
 
 Place the harvest drone down on a chest (sneak + right click) to bind it to that chest. It will pull hoes from this inventory which it uses to harvest crops and trees in the area. Be sure to restock the hoes. Place a charging station nearby with a Dispenser upgrade in it to give the Drone a place to recharge; it will seek out these charging stations automatically. Life and Standby Upgrades are recommended. 
 
 ![2021-03-28_22 02 32](https://user-images.githubusercontent.com/9543430/112777922-56cc3780-9011-11eb-8c41-898471b04427.png)
+
+See it in action: https://streamable.com/tkdw17
 
 
 #### Ars Nouveau Fell Turrets
@@ -121,8 +128,7 @@ As the Spawner generates the Magma Cubes, they're inflicted with Withering by th
 
 Of course, we should still consider using an Aura Detector to disable the spawner when Aura is filled. If using a Vanilla Spawner, right click it with a Comparator to enable Redstone control. Some form of ranged item collection is also recommended as they will drop small amounts of Magma Cream as they die. 
 
-
-
+See it in action: https://streamable.com/k792zr
 
 
 
