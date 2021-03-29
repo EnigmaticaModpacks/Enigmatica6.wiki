@@ -54,6 +54,74 @@ Spell Turrets are pretty flexible tools for automation in Ars Nouveau. A simple 
 ![2021-03-28_22 22 30](https://user-images.githubusercontent.com/9543430/112779176-1cb06500-9014-11eb-824b-6ceb7c022519.png)
 
 
+## Swamp Homi
+
+![2021-03-28_20 29 27](https://user-images.githubusercontent.com/9543430/112779439-ba0b9900-9014-11eb-9a40-5998148fda50.png)
+
+The Swamp Homi produces Aura by converting Mossy stone variants, such as Mossy Cobblestone or Mossy Stone Bricks to their clean counterpart. Therefore the trick to producing Aura with it is three-fold: Produce Mossy Cobble, place it, and remove the resulting plain Cobblestone.
+
+The Homi covers only a small 5x5x5 area, but that's workable. 
+
+![2021-03-28_20 31 37](https://user-images.githubusercontent.com/9543430/112779604-179fe580-9015-11eb-8ba3-e108cdb7a9e8.png)
+
+Creating Mossy Cobblestone and similar blocks would normally require a vine farm and an auto crafter of some sort, but we've got a few other options here. Mekanism can convert Cobble to Mossy Cobble, for instance, in it's Metallurgic Infuser, and Thermal Series can as well with some Water and it's Fluid Encapsulator. However, perhaps easiest of all is the Pedestals Cobble Generator which produce different stones based on what's beneath them.
+
+In this case, a vine below the pedestal will cause it to produce Mossy Cobblestone. Perfect!
+
+### The Setup
+![2021-03-28_22 38 49](https://user-images.githubusercontent.com/9543430/112780253-744fd000-9016-11eb-934e-542d8750b400.png)
+
+
+#### What we need:
+* One Swamp Homi
+* One Pedestal
+* One Cobble Generator Upgrade for the Pedestal
+* One Vine
+* Two Modular Routers
+* One Puller MK1 Module
+* One Placer Module
+* One Breaker Module
+* One Void Module
+
+Setting this up should be pretty straight forward. 
+
+The Pedestal should be placed down first on a helper block, then remove the helper block. This allows the vine to be placed safely under it. Once ready, install the Cobble Generator Upgrade on the Pedestal.
+
+The Modular Router adjacent to the Pedestal has the Puller and Placer modules in it set to pull from the Pedestal and Place below it. The second router is configured with the Breaker and Void Modules. Importantly, the Breaker module is set to blacklist Mossy Cobblestone. Feel free to keep the Cobble instead, by replacing the Void Module with a Sender Module linked to a large storage container. 
+
+This isn't the fastest setup, but it is very compact, which is excellent for tight quarters, such as setting it up under a Natural Altar. 
+
+Lastly, strongly consider an automatic turnoff for this contraption. An Aura Detector can be used to emit Redstone at a certain limit. Below is a very basic Redstone switch that disables the Breaker Router and the Pedestal. The Comparator on the Aura Detector reads the local level of Aura and the Comparator feeding into it is outputting 14, due to the number of items in the Dropper. 
+
+![2021-03-28_22 53 03](https://user-images.githubusercontent.com/9543430/112781204-613dff80-9018-11eb-8080-12ac8abf8692.png)
+
+
+## Offshoot Observer
+
+![2021-03-28_23 01 05](https://user-images.githubusercontent.com/9543430/112781806-926aff80-9019-11eb-8cec-39eb0234aeac.png)
+
+This is more of a mid game Aura Generator as it requires access to the Nether just to craft, as well as for some of the extras we'll use. It works by generating Aura whenever slimes split. We can force that to happen pretty readily, however. 
+
+### The Setup
+
+![2021-03-28_23 06 11](https://user-images.githubusercontent.com/9543430/112782084-3785d800-901a-11eb-8699-6d599224aaca.png)
+
+#### What we need:
+* One Offshoot Observer
+* One Magma Cube Spawner
+* A bunch of Wither Roses
+
+That's a pretty short list, but some of these things can be hard to come by. Magma Cube Spawners can be found in the Nether in some Bastions and can be moved with Silk Touch or Cardboard Boxes. If one cannot be found, PneumaticCraft and Industrial Foregoing can both be used to spawn them instead.
+
+The Wither Roses, however, might take a little more work since they're normally only obtained when the Wither boss kills another mob. Of course, growing more is quite a simple feat once the first has been found.
+
+As the Spawner generates the Magma Cubes, they're inflicted with Withering by the Wither Roses and begin to take damage. They quickly split and then die, generating a nice amount of Aura. 
+
+Of course, we should still consider using an Aura Detector to disable the spawner when Aura is filled. If using a Vanilla Spawner, right click it with a Comparator to enable Redstone control. Some form of ranged item collection is also recommended as they will drop small amounts of Magma Cream as they die. 
+
+
+
+
 
 
 
