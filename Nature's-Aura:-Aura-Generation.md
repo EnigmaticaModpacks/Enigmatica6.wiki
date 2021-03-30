@@ -100,7 +100,7 @@ The Modular Router adjacent to the Pedestal has the Puller and Placer modules in
 
 This isn't the fastest setup, but it is very compact, which is excellent for tight quarters, such as setting it up under a Natural Altar. 
 
-Lastly, strongly consider an automatic turnoff for this contraption. An Aura Detector can be used to emit Redstone at a certain limit. Below is a very basic Redstone switch that disables the Breaker Router and the Pedestal. The Comparator on the Aura Detector reads the local level of Aura and the Comparator feeding into it is outputting 14, due to the number of items in the Dropper. 
+Lastly, strongly consider an automatic turnoff for this contraption. An Aura Detector can be used to emit Redstone at a certain limit. Below is a very basic Redstone switch that disables the Breaker Router and the Pedestal. The Comparator on the Aura Detector reads the local level of Aura and the Comparator feeding into it is outputting 14 due to the number of items in the Dropper. Note that the Router is set to Low Redstone mode and the Comparators are in their default configuration. 
 
 ![2021-03-28_22 53 03](https://user-images.githubusercontent.com/9543430/112781204-613dff80-9018-11eb-8080-12ac8abf8692.png)
 
