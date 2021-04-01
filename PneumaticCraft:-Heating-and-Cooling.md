@@ -26,13 +26,13 @@ The two ends are thermally linked, however. As the blue side gets colder, so too
 
 ### Heat Sinks and Heat Pipes
 
-By adding a heat sink to the cold side of the Vortex Tube, we increase the surface area, allowing more air contact. This in turn means the cold side warms up closer to ambient temperature. 
+By adding a Heat Sink to the cold side of the Vortex Tube, we increase the surface area, allowing more air contact. This in turn means the cold side warms up closer to ambient temperature. 
 
 ![2021-03-31_22 44 04](https://user-images.githubusercontent.com/9543430/113236337-a9f0f500-9272-11eb-83a4-4d8517240e63.png)
 
 The biome does have a role to play here as well, with hot biomes like Deserts or Nether Locales contributing more heat than cold biomes. This testing world is a Void which is considered cool, so keep this in mind when building in your world.
 
-There's only room for a single heat sink on the Vortex Tube, but we can extend this with Heat Pipe. Heat Pipe helps transmit heat towards cold blocks, leading to an equilibrium between a hot and cold block. Adding a few pieces of pipe and more heat sinks lets us raise the temperature of our system a bit more. 
+There's only room for a single Heat Sink on the Vortex Tube, but we can extend this with Heat Pipe. Heat Pipe helps transmit heat towards cold blocks, leading to an equilibrium between a hot and cold block. Adding a few pieces of pipe and more Heat Sinks lets us raise the temperature of our system a bit more. 
 
 Heat Pipe can also help move Heat from the hot side of the Vortex Tube into the Refinery. This allows the Vortex Tube to be placed further away, which may help if space is limited. 
 
@@ -40,7 +40,7 @@ Heat Pipe can also help move Heat from the hot side of the Vortex Tube into the 
 
 ### Insulation
 
-You may notice that while the cold side is getting quite close to ambient, the hot side is not really increasing much. Well, we have the same effect going on there as we do with the Heat sink on the other side. The Refinery itself is acting as a heat sink, losing heat to each air block it's touching. 
+You may notice that while the cold side is getting quite close to ambient, the hot side is not really increasing much. Well, we have the same effect going on there as we do with the Heat Sink on the other side. The Refinery itself is acting as a Heat Sink, losing heat to each air block it's touching. 
 
 Insulating the Refinery is simple enough: Cover it with any block that doesn't interact with the heat system. Therefore we can insulate it with nearly anything, including glass, pipes, trap doors, or leaves. Do note that some blocks are heat sensitive. Check uses on Heat Pipes in JEI to see a full list. But to offer an example, Lava will contribute it's heat into the refinery, at least until it cools off and turns into something else.
 
@@ -86,11 +86,11 @@ So long as an advanced compressor remains below 50C, it will run at 100% fuel ef
 
 ![2021-03-31_21 50 14](https://user-images.githubusercontent.com/9543430/113232489-30093d80-926b-11eb-9125-2f5fea9a3aad.png)
 
-Placed directly against a compressor, Heat Sinks can greatly increase the surface area, and thereby dissipate a lot more heat. Now, the compressor above is running LPG and has no Speed Upgrades. With only one Heat Sink, it's running at 71C or 93% efficiency. The same configuration without a heat sink results in a temperature of 185C and 55% efficiency. 
+Placed directly against a compressor, Heat Sinks can greatly increase the surface area, and thereby dissipate a lot more heat. Now, the compressor above is running LPG and has no Speed Upgrades. With only one Heat Sink, it's running at 71C or 93% efficiency. The same configuration without a Heat Sink results in a temperature of 185C and 55% efficiency. 
 
 Now between fuel input, air output, and Redstone control to keep the compressor running safely, that only leaves us three sides to work with. Adding two more Heat Sinks brings the temp back down below 50C. But if we want to speed it up, that's not going to suffice. 
 
-As previously discussed, Heat Pipes don't dissipate heat themselves, in fact they're insulated to _prevent_ heat loss. But they do move heat by attempting to find equilibrium between hot and cold. Therefore, we can use them as attachment points for more heat sinks.
+As previously discussed, Heat Pipes don't dissipate heat themselves, in fact they're insulated to _prevent_ heat loss. But they do move heat by attempting to find equilibrium between hot and cold. Therefore, we can use them as attachment points for more Heat Sinks.
 
 ![2021-03-31_22 02 44](https://user-images.githubusercontent.com/9543430/113233423-2aacf280-926d-11eb-934e-bd1d08b1a591.png)
 
@@ -98,7 +98,7 @@ As previously discussed, Heat Pipes don't dissipate heat themselves, in fact the
 
 Adding just three heat pipes lets us bring our total Heat Sink count up from three to fifteen. This also lets us add three speed upgrades while remaining at 50C. Not bad, right?
 
-Well... a compressor can hold 10 speed upgrades, generating quite a bit of air and heat in return. Cooling it with only heat sinks is going to be massive, costly, and eventually reaches a limit where heat pipes simply can't move heat away fast enough. 
+Well... a compressor can hold 10 speed upgrades, generating quite a bit of air and heat in return. Cooling it with only Heat Sinks is going to be massive, costly, and eventually reaches a limit where heat pipes simply can't move heat away fast enough. 
 
 ### Air Grate Tube Modules
 
@@ -106,9 +106,9 @@ Great for pushing mobs around, Air Grate Tube Modules can also cool any Heat Sin
 
 ![2021-04-01_07 30 57](https://user-images.githubusercontent.com/9543430/113288422-f3fec880-92bc-11eb-89ea-c60a42552107.png)
 
-Consider these two compressors. Both are burning LPG and have three Speed Upgrades. The one in the front has only a single heat sink on it and is at 144C. The one in the back, however has the same setup, but with the addition of an Air Grate pointed at the singular Heat Sink. That one is running at a cool 83C. 
+Consider these two compressors. Both are burning LPG and have three Speed Upgrades. The one in the front has only a single Heat Sink on it and is at 144C. The one in the back, however has the same setup, but with the addition of an Air Grate pointed at the singular Heat Sink. That one is running at a cool 83C. 
 
-That's certainly a lot cooler. But that Air Grate at it's current 0.6 bar of pressure could be reaching a lot more than one heat sink. In fact, it would be able to reach a 5x5x5 cube of heat sinks.
+That's certainly a lot cooler. But that Air Grate at it's current 0.6 bar of pressure could be reaching a lot more than one Heat Sink. In fact, it would be able to reach a 5x5x5 cube of Heat Sinks.
 
 ![2021-04-01_07 36 48](https://user-images.githubusercontent.com/9543430/113288476-06790200-92bd-11eb-9536-528360dd015d.png)
 
@@ -116,7 +116,7 @@ Expanding our setup out to 9 Heat Sinks with a single Air Grate brings our Compr
 
 ![2021-04-01_07 40 44](https://user-images.githubusercontent.com/9543430/113289230-f44b9380-92bd-11eb-8ca5-a0f808d7766d.png)
 
-OF course, nothing is stopping us from pointing more Air Grates at this setup. Or from re-configuring it so the Air Grates come into contact with more Heat Sinks. The setup shown below, for example, gets us to 49C with only five heat sinks. Each one is being cooled by the same air grate. 
+OF course, nothing is stopping us from pointing more Air Grates at this setup. Or from re-configuring it so the Air Grates come into contact with more Heat Sinks. The setup shown below, for example, gets us to 49C with only five Heat Sinks. Each one is being cooled by the same air grate. 
 
 ![2021-04-01_07 46 49](https://user-images.githubusercontent.com/9543430/113289655-7b007080-92be-11eb-8e07-dc09ba80585f.png)
 
