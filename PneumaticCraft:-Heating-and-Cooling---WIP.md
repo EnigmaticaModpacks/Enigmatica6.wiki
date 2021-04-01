@@ -6,7 +6,7 @@ Some blocks will heat up on use and become less efficient, others only work abov
 If you haven't already taken a look at compressors, now would be a good time to [brush up](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage). The basic ones, which max out at 5 bar of pressure, are great for machines like the Pressure Chamber or Assembly Table, but they aren't sufficient for powering a Pressurized Spawner or a suit of Pneumatic Armor. For these and other things, Advanced Compressors exist. With the higher pressures, however, comes a new challenge: Heat. 
 
 
-### Heating Things Up
+## Heating Things Up
 
 Getting beyond basic compressors and machines will ultimately require Plastic to make Circuit Boards. Making Plastic, however, means first refining Oil in the Refinery.
 
@@ -14,7 +14,7 @@ Getting beyond basic compressors and machines will ultimately require Plastic to
 
 The Refinery uses high heat to break down Oil into Diesel, Kerosene, Gasoline, and LPG, the last of which can than be converted into Plastic. But how do we supply the heat?
 
-#### Vortex Tubes
+### Vortex Tubes
 
 ![2021-03-31_21 03 33](https://user-images.githubusercontent.com/9543430/113229281-a6ef0800-9264-11eb-9d40-94447ae2f147.png)
 
@@ -24,7 +24,7 @@ The Vortex Tube is a simple machine that uses swirling air to create a heat diff
 
 The two ends are thermally linked, however. As the blue side gets colder, so too does the hot side. To make the hot side as hot as possible, we need to warm up the cold side a bit.
 
-#### Heat Sinks and Heat Pipes
+### Heat Sinks and Heat Pipes
 
 By adding a heat sink to the cold side of the Vortex Tube, we increase the surface area, allowing more air contact. This in turn means the cold side warms up closer to ambient temperature. 
 
@@ -38,7 +38,7 @@ Heat Pipe can also help move Heat from the hot side of the Vortex Tube into the 
 
 ![2021-03-31_22 48 45](https://user-images.githubusercontent.com/9543430/113236683-59c66280-9273-11eb-875b-8b80d99078a8.png)
 
-#### Insulation
+### Insulation
 
 You may notice that while the cold side is getting quite close to ambient, the hot side is not really increasing much. Well, we have the same effect going on there as we do with the Heat sink on the other side. The Refinery itself is acting as a heat sink, losing heat to each air block it's touching. 
 
@@ -52,7 +52,7 @@ With insulation in place, we see our temperature start to soar.
 
 Of course, the process of refining oil will use this heat still, and with only 5 bar of pressure going into this Vortex Tube, the temperature will start to drop. One Vortex tube can easily keep the refinery above the required 100C, but adding more heat will also make the refining process faster.
 
-#### Cross Mod Interactions
+### Cross Mod Interactions
 
 It should be noted at this point that PNC has some very much intended cross mod compatibility built into it when it comes to heat. Firstly, it's fully compatible with Mekanism's heat system. You likely won't be running a boiler with a Vortex Tube any time soon, but a Resistive Heater is a fantastic way of heating a Refinery, or any other block that needs heat.
 
@@ -60,11 +60,11 @@ Similarly, Immersive Engineering's External Heater can supply heat to attached P
 
 Lastly, while not _quite_ a cross mod interaction, if a heat pipe is connected to a Vanilla Furnace or Blast Furnace, it will power them, smelting any items in them. This can have interesting implications for mods such as Create.
 
-### Cooling Things Down
+## Cooling Things Down
 
 So far we've focused on only one end of the spectrum and contentedly vented our cooling in the quest for heat. But the cold end of that Vortex Tube can be put to excellent use. 
 
-#### Heat Frames
+### Heat Frames
 
 ![2021-03-31_23 41 38](https://user-images.githubusercontent.com/9543430/113240537-eb859e00-927a-11eb-8206-920361f453cc.png)
 
@@ -80,7 +80,7 @@ Once it is sufficiently cold, simply drop a bucket (or tank) of fluid inside the
 
 This process does require a lot of cooling, and therefore a lot of air. Additionally, some recipes will grant a bonus depending on how cold they are. Keeping the Heat Frame Cold enough to maintain that bonus will require more than 5 bar of pressure, which brings us to the next topic: Advanced Compressors.
 
-#### Advanced Compressors
+## Advanced Compressors
 
 So long as an advanced compressor remains below 50C, it will run at 100% fuel efficiency. However, for every mL of air generated, a certain amount of heat is also produced in the machine. This means better fuels such as Gasoline and LPG also generate more Heat per tick simply because they generate more Air per tick. Compressors will dissipate a bit of heat by themselves if left exposed to Air, but not nearly enough. The simplest way to expand this is the Heat Sink.
 
@@ -99,5 +99,43 @@ As previously discussed, Heat Pipes don't dissipate heat themselves, in fact the
 Adding just three heat pipes lets us bring our total Heat Sink count up from three to fifteen. This also lets us add three speed upgrades while remaining at 50C. Not bad, right?
 
 Well... a compressor can hold 10 speed upgrades, generating quite a bit of air and heat in return. Cooling it with only heat sinks is going to be massive, costly, and eventually reaches a limit where heat pipes simply can't move heat away fast enough. 
+
+### Air Grate Tube Modules
+
+Great for pushing mobs around, Air Grate Tube Modules can also cool any Heat Sinks they're blowing against. Giving them more pressure allows them to reach more Heat Sinks, but even at just 0.6 bar they can be very effective. 
+
+![2021-04-01_07 30 57](https://user-images.githubusercontent.com/9543430/113288422-f3fec880-92bc-11eb-89ea-c60a42552107.png)
+
+Consider these two compressors. Both are burning LPG and have three Speed Upgrades. The one in the front has only a single heat sink on it and is at 144C. The one in the back, however has the same setup, but with the addition of an Air Grate pointed at the singular Heat Sink. That one is running at a cool 83C. 
+
+That's certainly a lot cooler. But that Air Grate at it's current 0.6 bar of pressure could be reaching a lot more than one heat sink. In fact, it would be able to reach a 5x5x5 cube of heat sinks.
+
+![2021-04-01_07 36 48](https://user-images.githubusercontent.com/9543430/113288476-06790200-92bd-11eb-9536-528360dd015d.png)
+
+Expanding our setup out to 9 Heat Sinks with a single Air Grate brings our Compressor's heat down to a cool 45C; cooler than with 15 Heat Sinks passively radiating heat!
+
+![2021-04-01_07 40 44](https://user-images.githubusercontent.com/9543430/113289230-f44b9380-92bd-11eb-8ca5-a0f808d7766d.png)
+
+OF course, nothing is stopping us from pointing more Air Grates at this setup. Or from re-configuring it so the Air Grates come into contact with more Heat Sinks. The setup shown below, for example, gets us to 49C with only five heat sinks. Each one is being cooled by the same air grate. 
+
+![2021-04-01_07 46 49](https://user-images.githubusercontent.com/9543430/113289655-7b007080-92be-11eb-8e07-dc09ba80585f.png)
+
+And adding a few more Air Grates brings the heat down even more to 41C:
+
+![2021-04-01_07 49 21](https://user-images.githubusercontent.com/9543430/113290027-0aa61f00-92bf-11eb-9dac-3affc5fc3e72.png)
+
+### Disclaimer: 
+The keen eyed-among you may have noticed the use of Creative Compressors by now. Rest assured, the same tests have been done with directly powering the Air Grate with the Compressor it is cooling and it is still very much worth it in terms of efficiency. The gains from cooling far outweigh the trivial air loss from running the Air Grates. In fact, as of this writing the Air Grates cost nothing to run. This is likely to change, but I would assume they'd be in line with their normal usage costs, which is 2 mL/t per entity pushed. 
+
+Active Cooling is also possible with Vortex Tubes, but they are far less efficient than a simple Air Grate and Heat Sink Combo. 
+
+Consider the setup below:
+
+![2021-04-01_09 01 08](https://user-images.githubusercontent.com/9543430/113297878-2ca49f00-92c9-11eb-8884-7d6443859926.png)
+
+With ten speed Upgrades in it, it is running hot: about 320C when checked at around 10 bar of pressure. At that point it was running at 11% efficiency, producing 360 mL/t of air. Meanwhile the Vortex Tubes were consuming 212 mL/t of air. That's a net gain of 148 mL/t... Now compare that to the earlier Advanced Compressor with three Speed Upgrades and a single Heat Sink. That too was running hot, but much slower and produced 143 mL/t. So all this really manages to do is to burn fuel a lot faster.
+
+In short, the Vortex Tube doesn't make for very efficient air production. It's best left for heating and cooling other machines. 
+
 
 
