@@ -123,6 +123,73 @@ That's the setup complete. Very lightweight and easy to build early on. The best
 
 How far can you take it?
 
+## Gourmaryllis
+
+![2021-04-03_17 09 23](https://user-images.githubusercontent.com/9543430/113491529-6929f380-949f-11eb-8f98-7ba4f64bad5d.png)
+
+Another classic mana generator, the Gourmaryllis eats food and converts it to mana. Briefly, we want to feed it high value food and we want to alternate between two or more food items. Lastly, we _must_ wait until it has finished the first piece of food before dropping a second. If it's still processing the first, the second one will simply be destroyed. 
+
+Once again, we're going to lean on some extra mods to simplify this. Like all of the Botania flowers, it can be automated with only Botania and Vanilla mechanics, but it's OK to take shortcuts now and then. 
+
+For this setup, we're going to use foods that rely strictly on grown crops. No, the Gourmaryllis isn't vegan. It's just simpler to automate food that doesn't rely on killing animals. Of course, feel free to use whatever foods you like.
+
+This setup also won't focus much on the actual food automation. For that, Garden Cloches, Solar Insulators, fancy Create based farms, Sylph Farms, or many others are available and make the process of growing the crops simple. For the actual crafting, you can automate it with Refined Storage, Mekanism's Formulaic Assemblicator, an RFTools Crafter, or a Thermal Series Sequential Fabricator to name just a few options. There are many more. 
+
+#### The Setup:
+
+![2021-04-03_17 44 19](https://user-images.githubusercontent.com/9543430/113492305-81e8d800-94a4-11eb-9b96-d911bccd81e8.png)
+
+What we need: 
+* Gourmaryllis
+* Mana Spreader
+* Mana Pool
+* Mana Detector
+* Some Redstone Dust
+* Some Solid Blocks
+* Two Redstone Comparators
+* Redstone Torch
+* Two Powered Toggle Latches
+* Four Modular Routers
+* Two Dropper Modules
+* Two Puller Module MK1
+* Two Sender Module MK2
+* Two inventories of any kind
+
+There's a lot more going on here than the previous automations. That's largely due to the extra conditions required by the Gourmaryllis. Let's set through it from start to end. This is not as complicated as it might seem. 
+
+First, the Gourmaryllis receives a piece of food. The first one is probably going to be hand delivered. This results in a stream of mana bursts being sent from the Spreader in the ground up through a Mana Detector and into a Mana Pool. 
+
+The mana detector simply outputs a Redstone Signal when it's receiving mana. This tends to flicker a bit, however, causing a pulsing redstone signal. That's no good for our needs, so we need to stabilize it a bit. We'll fall back to a simple Vanilla Redstone mechanic: The Comparator Decay Clock. 
+
+![2021-04-03_18 02 22](https://user-images.githubusercontent.com/9543430/113492636-ce351780-94a6-11eb-8acc-719d5cacf17b.png)
+
+When given a pulse on any of the Redstone Dust, these Decay clocks will pass the signal around in a loop, slowly loosing signal strength. Since it's constantly being refreshed by the pulsing of the Mana Detector, however it keeps outputting a constant signal to the right where it's disabling a Redstone Torch. 
+
+Once the signal decays, the Redstone Torch turns back on, powering the line of Redstone below. This sends a signal into the two Powered Toggle Latches. 
+
+These Latches are simplified Vanilla latches. When a signal comes in from the back, they toggle the output out the front. By setting them up with one on and the other off initially, we can have an alternating signal to power the two Modular Routers.
+
+Finally, the Routers themselves are configured in Pulse activation mode with a Dropper Module. The benefit to using a Modular Router over a simple dropper is control: The Router can be configured with Stack Upgrades to drop, for instance 8 pieces of food per pulse, allowing it to feed 8 Gourmaryllis flowers per toggle.
+
+See it in action: https://streamable.com/1vumbb
+
+The remaining routers have been off screen this entire time. They're simply set up to pull items from below them and send them to the dropper routers.
+
+![2021-04-03_18 12 31](https://user-images.githubusercontent.com/9543430/113492796-2c162f00-94a8-11eb-9157-c579b579a8c0.png)
+
+
+## Entropinnyum
+
+WIP
+
+## Dandelifeon
+
+WIP
+
+
+
+
+
 
 
 
