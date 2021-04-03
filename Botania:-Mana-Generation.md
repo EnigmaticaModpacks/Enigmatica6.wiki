@@ -169,7 +169,7 @@ Once the signal decays, the Redstone Torch turns back on, powering the line of R
 
 These Latches are simplified Vanilla latches. When a signal comes in from the back, they toggle the output out the front. By setting them up with one on and the other off initially, we can have an alternating signal to power the two Modular Routers.
 
-Finally, the Routers themselves are configured in Pulse activation mode with a Dropper Module. The benefit to using a Modular Router over a simple dropper is control: The Router can be configured with Stack Upgrades to drop, for instance 8 pieces of food per pulse, allowing it to feed 8 Gourmaryllis flowers per toggle.
+Finally, the Routers themselves are configured in Pulse activation mode with a Dropper Module.
 
 See it in action: https://streamable.com/1vumbb
 
