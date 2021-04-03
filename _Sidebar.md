@@ -7,6 +7,7 @@
     - [Thermal Expansion](https://github.com/NillerMedDild/Enigmatica6/wiki/Thermal-Expansion)
 - [How To](https://github.com/NillerMedDild/Enigmatica6/wiki/How-To)
     - [Cobbleworks](https://github.com/NillerMedDild/Enigmatica6/wiki/Cobbleworks)
+    - [Botania: Basic Mana Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Botania:-Mana-Generation)
     - [Nature's Aura: Basic Aura Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Nature's-Aura:-Aura-Generation)
     - [PneumaticCraft: Safe Compressor Usage](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage)
     - [PneumaticCraft: Heating and Cooling](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Heating-and-Cooling)
