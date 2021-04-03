@@ -17,7 +17,7 @@ These flowers are pretty simple in terms of what they need:
 
 They'll happily eat any burnable items that are dropped in the area and slowly convert them to mana. Once they've finished burning an item, they'll grab a new one. 
 
-#### The setup: 
+#### The Setup: 
 ![2021-04-03_14 48 45](https://user-images.githubusercontent.com/9543430/113488753-eba9b780-948d-11eb-8288-450867726685.png)
 
 What we need:
@@ -39,7 +39,7 @@ So the way this is working is fairly simple. The Hopper is full of Charcoal and 
 
 But, what happens when the pool fills up? Well, it just slowly drops all the fuel, each piece despawning after five minutes and being replaced. That's no good, right? Let's fix that.
 
-#### The setup:
+#### The Setup:
 ![2021-04-03_15 24 43](https://user-images.githubusercontent.com/9543430/113489192-c5394b80-9490-11eb-9a01-8dfa5bdf04bc.png)
 
 What we need:
@@ -72,6 +72,47 @@ Just like with FE generation, there are better ways than spamming Coal burning g
 ![2021-04-03_15 50 59](https://user-images.githubusercontent.com/9543430/113489841-902ef800-9494-11eb-9df9-56751664c031.png)
 
 Once you've mastered the Runic Altar and started generating some Runes, a couple new generating flora open up to you. One of the cheapest to make is the Rosa Arcana. 
+
+#### The Setup: 
+![2021-04-03_16 18 00](https://user-images.githubusercontent.com/9543430/113490481-392b2200-9498-11eb-89c9-3e82ddb383ab.png)
+
+The Rosa Arcana operates on a similar principle to the Endoflame. Rather than burning coal, however, it converts XP orbs to mana, and does so rather quickly. It's more efficient if it's pulling XP straight off of a player standing nearby, but we want this to run when we're off doing other things. Right?
+
+This setup relies heavily on other mods in the pack. Cross mod interactions for the win!
+
+What we need: 
+* Rosa Arcana
+* Mana Spreader
+* Mana Pool
+* Redstone Comparator
+* Redstone Repeater
+* Analog Lever
+* Some Redstone Dust
+* Some Solid Blocks
+* Mob Spawner
+* Block of Coal
+* Five Pedestals from the Pedestals mod and some Upgrades
+    * Exp Magnet Upgrade
+    * Exp Tank Upgrade
+    * Exp Dropper Upgrade
+    * Auto Attacker Upgrade
+    * Export Upgrade
+* Some inventory for storing drops
+
+So, let's start with the actual Rosa Arcana setup. We see the same shut-off circuit as used for the Endoflames, so we won't cover that again. Just remember it's always best to turn things off when they're not needed. Especially things that are dropping items into the world. Pedestals are always on unless powered by a Redstone signal. 
+
+With Pedestals, orientation is important. Take note that the Pedestal under the Mana Spreader, which has the Exp Dropper Upgrade installed, is in fact upside down. This way the orbs drop down instead of being shot up and through the other blocks. Installing Upgrade coins onto Pedestals is as simple as a right click. 
+
+To the side of the Rosa Arcana setup is another Pedestal, this one with the Exp Tank Upgrade installed. This simply provides an extra buffer of XP and is, for the most part, optional.
+
+![2021-04-03_16 35 00](https://user-images.githubusercontent.com/9543430/113490818-a17b0300-949a-11eb-95ff-9f82d4b68711.png)
+
+Next up is the actual mob spawning area. Do note that Vanilla Spawners may be moved if broken with Silk Touch. Mekanism Cardboard Boxes also work, as does the Ars Nouveau Extract spell. So feel free to build this anywhere you like. Putting it under your base is a good way to have constant XP generation. 
+
+Apotheosis, the mod responsible for this mobility, also allows Spawners to be upgraded. Of note, sneak right clicking it with a Redstone Comparator will make the Spawner react to Redstone signals. Handy!
+
+
+
 
 
 
