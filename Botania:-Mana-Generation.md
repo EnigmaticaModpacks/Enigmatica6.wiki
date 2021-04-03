@@ -103,13 +103,25 @@ So, let's start with the actual Rosa Arcana setup. We see the same shut-off circ
 
 With Pedestals, orientation is important. Take note that the Pedestal under the Mana Spreader, which has the Exp Dropper Upgrade installed, is in fact upside down. This way the orbs drop down instead of being shot up and through the other blocks. Installing Upgrade coins onto Pedestals is as simple as a right click. 
 
-To the side of the Rosa Arcana setup is another Pedestal, this one with the Exp Tank Upgrade installed. This simply provides an extra buffer of XP and is, for the most part, optional.
+To the side of the Rosa Arcana setup is another Pedestal, this one with the Exp Tank Upgrade installed. This simply provides an extra buffer of XP and is, for the most part, optional. Link it to the Exp Dropper Pedestal with a Linking Tool: Hold the Linking tool in your hand and Sneak Right click the **receiving** Pedestal, then Sneak Right Click the **sending** Pedestal. So, start with the Dropper, then the Tank.
 
 ![2021-04-03_16 35 00](https://user-images.githubusercontent.com/9543430/113490818-a17b0300-949a-11eb-95ff-9f82d4b68711.png)
 
 Next up is the actual mob spawning area. Do note that Vanilla Spawners may be moved if broken with Silk Touch. Mekanism Cardboard Boxes also work, as does the Ars Nouveau Extract spell. So feel free to build this anywhere you like. Putting it under your base is a good way to have constant XP generation. 
 
 Apotheosis, the mod responsible for this mobility, also allows Spawners to be upgraded. Of note, sneak right clicking it with a Redstone Comparator will make the Spawner react to Redstone signals. Handy!
+
+![2021-04-03_16 37 44](https://user-images.githubusercontent.com/9543430/113490996-9e344700-949b-11eb-97dc-61b6f22b0cc4.png)
+
+Pictured above is a simple spawn chamber. We won't discuss that any further here other than to mention Vector Plates which are what's being used to move the mobs around. What's important is the actual Pedestals. 
+
+First up, we have the Auto Attacker Pedestal directly in front of where the mobs come out. This attacks in an area, so exact placement isn't vital, but it was a handy way for me to stop the mobs from pouring out. By placing it on a Coal Block we are also filtering it so it won't attack us. This Pedestal will also act as item collection for us. It's linked to the Pedestal shown on the left which has the Export Upgrade installed. So all the drops are going into the inventory below that pedestal. Be sure to build in some overflow protection!
+
+Next, to the right of the Auto Attacker is the Exp Magnet Pedestal. This quite simply picks up the XP orbs generated from killing the mobs. It's linked to the tank so that it's sending the XP to the Tank and the Tank sends to the Dropper. Optionally, Exp Relay Upgrades can be used to 'pipe' the XP even further. It really all depends on if you prefer moving XP or moving Mana. 
+
+That's the setup complete. Very lightweight and easy to build early on. The best part, however, is that this scales well. The Spawner can be replaced with either a Mob Duplicator or a Pressurized Spawner, both of which can spawn mobs incredibly quickly. All of the Pedestals Upgrade coins can be enchanted to speed them up and increase their range. The Auto Attacker Pedestal can even be given an enchanted sword to increase it's damage, give it looting, etc. To install the weapon, simply hold it in your off hand and right click the Pedestal with a Tool Swapper. And, of course, the Mana Spreader can be upgraded as well. 
+
+How far can you take it?
 
 
 
