@@ -131,7 +131,7 @@ Another classic mana generator, the Gourmaryllis eats food and converts it to ma
 
 Once again, we're going to lean on some extra mods to simplify this. Like all of the Botania flowers, it can be automated with only Botania and Vanilla mechanics, but it's OK to take shortcuts now and then. 
 
-For this setup, we're going to use foods that rely strictly on grown crops. No, the Gourmaryllis isn't vegan. It's just simpler to automate food that doesn't rely on killing animals. Of course, feel free to use whatever foods you like.
+For this setup, I'd recommend food items that rely strictly on grown crops. No, the Gourmaryllis isn't vegan. It's just simpler to automate food that doesn't rely on killing animals. Of course, feel free to use whatever foods you like. Vegetable Curry and Veggie Burgers are two pretty decent food items, however, that can be made from only crops.
 
 This setup also won't focus much on the actual food automation. For that, Garden Cloches, Solar Insulators, fancy Create based farms, Sylph Farms, or many others are available and make the process of growing the crops simple. For the actual crafting, you can automate it with Refined Storage, Mekanism's Formulaic Assemblicator, an RFTools Crafter, or a Thermal Series Sequential Fabricator to name just a few options. There are many more. 
 
@@ -173,9 +173,9 @@ Finally, the Routers themselves are configured in Pulse activation mode with a D
 
 See it in action: https://streamable.com/1vumbb
 
-The remaining routers have been off screen this entire time. They're simply set up to pull items from below them and send them to the dropper routers.
+The remaining routers have been off screen this entire time. They're simply set up to pull items from below them and send them to the dropper routers. So this is where you'd input food items from your automation. 
 
-![2021-04-03_18 12 31](https://user-images.githubusercontent.com/9543430/113492796-2c162f00-94a8-11eb-9157-c579b579a8c0.png)
+![2021-04-03_18 12 31](https://user-images.githubusercontent.com/9543430/113494644-29bbd100-94b8-11eb-9a29-aa22ff94821e.png)
 
 
 ## Entropinnyum
