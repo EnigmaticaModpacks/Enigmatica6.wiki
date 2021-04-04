@@ -171,6 +171,8 @@ These Latches are simplified Vanilla latches. When a signal comes in from the ba
 
 Finally, the Routers themselves are configured in Pulse activation mode with a Dropper Module.
 
+As with the other automations, this one shuts off by itself. As soon as the mana pool fills, the spreader stops spreading and the last piece of food will leave a bit of mana in the spreader and the flower. So as soon as the pool starts accepting mana, the detector will send another pulse to get things moving again.
+
 See it in action: https://streamable.com/1vumbb
 
 The remaining routers have been off screen this entire time. They're simply set up to pull items from below them and send them to the dropper routers. So this is where you'd input food items from your automation. 
@@ -180,7 +182,68 @@ The remaining routers have been off screen this entire time. They're simply set 
 
 ## Entropinnyum
 
-WIP
+![2021-04-03_20 30 59](https://user-images.githubusercontent.com/9543430/113494965-92587d00-94bb-11eb-8bbd-f07623c038f1.png)
+
+The Entropinnyum is another that's available prior to opening the Alfheim Portal and as with each generating flora before it, it has it's own unique rules on how to use it. In this case, it absorbs an explosion from nearby TNT. So long as it's empty when the TNT goes off, the blast will do no damage.
+
+As with the Gourmaryllis, the focus of this won't be the production of TNT. There are plenty of ways to do that that are easily discovered through JEI. Instead, we'll focus on making a safe chamber for the Entropinnyum to produce mana without blowing up your base.
+
+#### The Setup:
+
+![2021-04-03_20 49 08](https://user-images.githubusercontent.com/9543430/113495253-45c27100-94be-11eb-8a0f-986001db12ae.png)
+
+#### View from above: 
+
+![2021-04-03_21 33 42](https://user-images.githubusercontent.com/9543430/113496121-6e4d6980-94c4-11eb-96bc-bbb12df17c2f.png)
+
+What we need:
+* Entropinnyum
+* Mana Spreader
+* Mana Detector
+* Mana Pool
+* Some Solid Blocks
+* Some Redstone Dust
+* Two Redstone Comparators
+* Redstone Torch
+* Blast Proof Blocks such as Obsidian or Hardened Glass
+* Modular Router
+    * Placer Module
+    * Blast Upgrade
+    * Detector Module
+
+We've got our friends the Mana Detector and the Decay Clock back from our Gourmaryllis setup. They're a pretty handy combo for a lot of Botania related automation!
+
+First thing, however, is to build containment for the TNT. Even with everything built 100% safe... we can never be too safe. And the last thing you want is for a stray TNT to go off and blow everything up. Our chamber is simple enough, it consists of a 3x3x3 box of blast proof blocks. Obsidian is easy to come by, but if you'd like something you can see through, Hardened Glass from Thermal Series is Blast Proof (and Wither Proof!). 
+
+In the back of the blast chamber is our Modular Router set to run on a pulse. This has the Blast Upgrade installed to make it immune to the TNT as well (just in case!), a Placer Module to put the TNT down in front of the router, and a Detector Module to light the TNT after placing it.
+
+Another router can be used to send TNT into it since there isn't much room left for a pipe of any kind. 
+
+The rest is for controlling the placement of the TNT. Like the Gourmaryllis before it, we need to ensure the TNT is placed only when the Entropinnyum is empty. The simplest way to do that is to use the Mana Detector to determine when the mana spreader stops firing. Again, the decay clock ensures the signal from the Mana Detector remains stable for the duration of the firing sequence. And that line of redstone feeds into a Redstone Torch around the back. As soon as the mana stops firing, the torch is enabled, providing the pulse required to trigger the Modular Router. 
+
+Also like the Gourmaryllis, this circuit takes care of shutting off the system when the pool is full. There may be a single piece of TNT wasted at the end, but since it's been built safe, nothing will blow up.
+
+There's a small problem with the build shown above: It doesn't work for more than one Entropinnyum. For that, we'll need to modify things a bit to trigger the router once for every flower we include. 
+
+To do this, we'll need a couple extra items:
+* Sequencer from RFTools
+* Nine Speed Upgrades for the Modular Router
+
+You'll probably want a better mana spreader by now too, but that's optional still since this is all controlled through Mana Detection.
+
+#### The Setup
+
+![2021-04-03_21 21 38](https://user-images.githubusercontent.com/9543430/113495965-1eba6e00-94c3-11eb-9377-5413bb84d746.png)
+
+Around back, we've changed things a bit. The Redstone Torch has been moved back to make room for the Sequencer. The Sequencer is configure to run through it's sequence once when a new signal arrives. And that signal only arrives when the Spreader has stopped sending mana to the pool.
+
+![2021-04-03_21 31 51](https://user-images.githubusercontent.com/9543430/113496082-1282e080-94c4-11eb-9adb-f80b157bba1d.png)
+
+The sequence itself is shown above. For anyone unfamiliar with the Sequencer, each white square represents an 'on' and each black square represents an 'off'. Therefore this will turn on and off eight times, once for each of the flowers we've placed nearby. 
+
+There are some extra options down below that are important as well. "Once1" means that the sequence will run through once completely when a signal is received. If a new signal comes in while it's running, it is ignored. The Delay is the number of ticks it waits at each square. So ours is sending a tick long pulse every two ticks. And the Sequence Length determines how many squares it will go through before it considers itself "done". In this case, at 16, it ends after the last square on the second row.
+
+See it in action: https://streamable.com/4td0hv
 
 ## Dandelifeon
 
