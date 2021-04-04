@@ -4,6 +4,8 @@ Botania doesn't like to show you numbers and such, which is both a blessing and 
 
 This tends to frighten people away, especially in the beginning, as they simply have no idea where to start. So let's cover some basic mana generation.
 
+The methods shown below are far from the only ways to do things. They aren't even necessarily optimal. And even though some alternatives are given, those lists are not exhaustive. Feel free to play with these examples and tweak them to your needs and capabilities. 
+
 ## Endoflames
 
 ![2021-04-03_14 53 24](https://user-images.githubusercontent.com/9543430/113488483-71c4fe80-948c-11eb-95b6-232d7c53237c.png)
@@ -247,7 +249,71 @@ See it in action: https://streamable.com/4td0hv
 
 ## Dandelifeon
 
-WIP
+![2021-04-03_21 59 39](https://user-images.githubusercontent.com/9543430/113496480-f5e8a780-94c7-11eb-8304-2f8ac64b34ac.png)
+
+The Dandelifeon is an end-game mana generator based upon [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) and follows a similar set of rules. Those rules are detailed in the Lexica Botania and, as important as they are, we're going to mostly ignore them. The long and short of the process is that the Cellular Blocks we'll place on the board will multiply and die based on the blocks neighboring them, causing them to spread. The longer the cells live before reaching the Dandelifeon in the middle, the more mana they'll generate.
+
+Why? Because as most anything on the internet, someone else has come up with an [optimal solution](https://www.reddit.com/r/botania/comments/5by0jl/optimal_100round_dandelifeon_setup/). 
+
+So all we need to concern ourselves with is setting up the playing field. 
+
+#### The Setup:
+![2021-04-03_22 08 28](https://user-images.githubusercontent.com/9543430/113496592-38f74a80-94c9-11eb-8c42-1563532b289e.png)
+
+As shown above, this flower requires a lot of room. The playing field is 25x25 to be exact, and the wall around it makes the entire build take up 27x27 blocks.
+
+The beauty of this build is the efficiency. Yes, Entropinnyums and Rosa Arcana can output more mana per tick. But this is no slouch and generates an enormous amount of mana for very little. Just six cellular blocks, or 2 beets, 2 carrots, 2 potatoes, and 6 cactus. That's... cheap.
+
+We'll also be using a timing system to control this, rather than a mana based system. The reasoning is simple: We know exactly how long it takes to play the game, and we ideally want to start it running again the moment it has finished, rather than once the mana has fully drained from the flower. This being an end game flower, pulling all the mana out quickly shouldn't be an issue. Gaia Spreaders are available at this point.
+
+As for the timing, the game lasts 100 rounds. Each round is half a second. Therefore a full game runs 50 seconds or 1000 game ticks. 
+
+What we need: 
+* Dandelifeon
+* Mana Spreader
+* Mana Pool
+* RFTools Timer
+* PneumaticCraft Pressure Tubes
+* PneumaticCraft Redstone Modules
+* Six Modular Routers
+    * Six Placer Modules
+    * Six Sync Upgrades
+* Two Levers
+
+First, the Modular Routers are placed as shown above. These are responsible for placing the Cellular Blocks, so each one will be given a Placer Module configured to place the blocks in the Up direction. Now, for this to work properly, they must all place the blocks in the same game tick. Thankfully Modular Routers has a solution to this: The Sync Upgrade. Any routers with a Sync Upgrade set to the same channel installed in them will all fire in the exact same game tick. To configure a channel, hold the stack of six and right click the air. Pick any number and they'll all be configured to that channel. Place one in each and then set them all to Redstone Pulse mode. 
+
+Next, the redstone itself. For this we'll use a new trick: PneumaticCraft Redstone Modules. These turn regular old Pressure Tubes into Redstone Conduits. Meaning we can take a signal in and send it to multiple output locations without worrying about signal decay. 15 in means 15 out. They can do a lot more than this, but for our setup here, that's all we need. 
+
+![2021-04-03_22 42 26](https://user-images.githubusercontent.com/9543430/113497056-f08e5b80-94cd-11eb-819f-c27667bb3df5.png)
+
+Simply run the tubes so they reach under each of the Modular Routers and then place a Redstone Module on top of each tube under a Router. The default settings are fine. 
+
+The RFTools Timer will take care of the input signal.
+
+![2021-04-03_22 44 38](https://user-images.githubusercontent.com/9543430/113497092-4fec6b80-94ce-11eb-9b52-dee71f1491b2.png)
+
+Run the pipes up and place a Redstone Module facing into the orange arrow of the Timer. Right click the Module with an empty hand and click the Red Arrow in the GUI to change it to Receive mode.
+
+The Timer should be set to "Pause while Redstone active" with a delay of 1000. The Pause option will stop the timer once a redstone signal is received on the blue arrow side of the timer. For now, our Lever will act as an off switch.
+
+With the Routers filled with Cellular blocks (ideally sent via another Router with a Distributor Module installed) only one thing remains: The Dandelifeon flower itself only operates when it's receiving a Redstone signal. For this, we'll just put a Lever under the block it's on and power it. Since the placement of the Cellular Blocks all happen in the same game tick, there's no reason to turn this off and on.
+
+Of course, we like things to shut off on their own, right? 
+
+So we'll use some of our previous tools to get that done here too: 
+
+![2021-04-03_22 59 20](https://user-images.githubusercontent.com/9543430/113497294-b5d9f280-94d0-11eb-968e-b58eb054c357.png)
+
+What we need:
+* Two Redstone Modules
+* More Pressure Tubes
+* Redstone Comparator
+* Analog Lever
+
+As in our earlier automations, the Comparator will read the level of the pool. With the help of the Analog Lever set to output a signal of 14, it will only output once full. The Redstone Modules are then used to transmit the signal over the game board to the timer, where the signal pauses the timer. 
+
+Watch it in action: https://streamable.com/hhl222
+
 
 
 
