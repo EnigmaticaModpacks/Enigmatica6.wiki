@@ -309,6 +309,7 @@ What we need:
 * More Pressure Tubes
 * Redstone Comparator
 * Analog Lever
+* Redstone Dust
 
 As in our earlier automations, the Comparator will read the level of the pool. With the help of the Analog Lever set to output a signal of 14, it will only output once full. The Redstone Modules are then used to transmit the signal over the game board to the timer, where the signal pauses the timer. 
 
