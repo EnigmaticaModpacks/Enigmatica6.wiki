@@ -65,7 +65,7 @@ The second table attempts to move as much steam as possible in order to maximize
 | 13    | 18     | 281    | 396                | 9      | 120        | 429   | 215        | 13,728,000               | 14,120,229                 |
 | 15    | 18     | 345    | 520                | 10     | 168        | 481   | 241        | 15,392,000               | 17,590,857                 |
 
-#### Optimized for Steam Production
+#### Optimized for Steam Recycling
 
 | Width | Height | Casing | Structural Glass | Rotors | Dispersers | Vents | Condensers | Steam Max Flow (mB/t) | Energy Production (FE/t) |
 |-------|--------|--------|--------------------|--------|------------|-------|------------|--------------------------|----------------------------|
