@@ -15,6 +15,7 @@
     - [PneumaticCraft: Heating and Cooling](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Heating-and-Cooling)
     - [Powah: Automating the Energizing Orb](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah:-Automating-the-Energizing-Orb)
 - [What Can Do...?](https://github.com/NillerMedDild/Enigmatica6/wiki/What-Can-Do...%3F)
+    - [Mob Spawning](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning)
 
 
 
