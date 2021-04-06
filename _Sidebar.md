@@ -14,6 +14,7 @@
     - [PneumaticCraft: Safe Compressor Usage](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage)
     - [PneumaticCraft: Heating and Cooling](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Heating-and-Cooling)
     - [Powah: Automating the Energizing Orb](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah:-Automating-the-Energizing-Orb)
+- [What Can Do...?](https://github.com/NillerMedDild/Enigmatica6/wiki/What-Can-Do...%3F)
 
 
 
