@@ -9,6 +9,7 @@
     - [Cobbleworks](https://github.com/NillerMedDild/Enigmatica6/wiki/Cobbleworks)
     - [Botania: Basic Mana Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Botania:-Mana-Generation)
     - [Botania: Automating the Runic Altar](https://github.com/NillerMedDild/Enigmatica6/wiki/Botania:-Automating-the-Runic-Altar)
+    - [Flux Networks: Automating Flux Dust](https://github.com/NillerMedDild/Enigmatica6/wiki/Flux-Networks:-Flux-Dust-Automation)
     - [Nature's Aura: Basic Aura Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Nature's-Aura:-Aura-Generation)
     - [PneumaticCraft: Safe Compressor Usage](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage)
     - [PneumaticCraft: Heating and Cooling](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Heating-and-Cooling)
