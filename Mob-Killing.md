@@ -44,6 +44,6 @@ With a Mana Condenser nearby the dying mobs will even help generate some of the 
 
 `Projectile > Harm > Amplify > Amplify > Amplify > Fortune > Fortune > Fortune > Item Pickup`
 
-While costly, the above spell can deal with a Wither Skeleton in about 3 hits. It gives us a nice Looting effect from the Fortune Spells, and the Item Pickup ensures that the items from the kill end up in any inventory directly adjacent to the Spell Turret. 
+While costly, the above spell can deal with a Wither Skeleton in 2-3 hits. It gives us a nice Looting effect from the Fortune Spells, and the Item Pickup ensures that the items from the kill end up in any inventory directly adjacent to the Spell Turret. 
 
 # WIP
