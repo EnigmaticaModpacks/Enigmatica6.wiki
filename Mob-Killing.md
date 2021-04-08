@@ -34,4 +34,16 @@ To go along with both of these, there are Collection Drones which will scan a la
 
 Smart Drones are the next evolution of automated killing in PneumaticCraft. These must be programmed in a Programmer but are far more flexible than their basic cousins. For instance one could be programmed to pick up a highly enchanted sword and kill mobs in an area until the sword is in need of repair. At this point it could drop of the sword for repair at a Pedestals XP Anvil, pick it up once more and continue the slaughter. Another one could be programmed to collect items and XP orbs, dropping those off into your storage system. 
 
+## Ars Nouveau
+
+Spell Turrets offer a great deal of flexibility when it comes to making a mob farm. Just place the turret, or multiple turrets, facing into the killing chamber and set them up with the spell of your choosing. Every time they get a Redstone pulse, they'll fire, potentially making short work of the mobs. 
+
+With a Mana Condenser nearby the dying mobs will even help generate some of the mana needed to cast. Though, realistically you'll likely want some Volcanic Accumulators to help supplement the cost, especially for more expensive spells. 
+
+#### Example Spell
+
+`Projectile > Harm > Amplify > Amplify > Amplify > Fortune > Fortune > Fortune > Item Pickup`
+
+While costly, the above spell can deal with a Wither Skeleton in about 3 hits. It gives us a nice Looting effect from the Fortune Spells, and the Item Pickup ensures that the items from the kill end up in any inventory directly adjacent to the Spell Turret. 
+
 # WIP
