@@ -16,7 +16,7 @@
     - [Powah: Automating the Energizing Orb](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah:-Automating-the-Energizing-Orb)
 - [What Can Do...?](https://github.com/NillerMedDild/Enigmatica6/wiki/What-Can-Do...%3F)
     - [Mob Spawning](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning)
-
+    - [Mob Killing](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Killing)
 
 
 
