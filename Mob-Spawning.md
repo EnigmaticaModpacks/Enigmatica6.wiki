@@ -25,7 +25,9 @@ The Mob Crusher then produces mob drops as if the mob were killed by a player, a
 The Mob Duplicator is an old standby that makes a return in modern modded Minecraft. It will forcibly spawn any mob that can be captured in a Mob Imprisonment Tool. Simply right click a mob with one to capture it and then insert the item into the machine to begin. 
 
 ## PneumaticCraft: Repressurized
-PneumaticCraft adds a new toy to it's arsenal of automation centric tools: The Pressurized Spawner.
+For a simple method of automated Spawning, PneumaticCraft has the Spawner Agitator which may be placed on any Vanilla Style Spawner (even those modified by Apotheosis) to cause it to continue spawning with no player present. 
+
+In addition to this, however, PneumaticCraft recently added a new toy to it's arsenal of automation centric tools: The Pressurized Spawner.
 
 This is a programmable Spawner that runs on Compressed Air and little else. Given enough air, it can run remarkably fast. 
 
@@ -49,11 +51,21 @@ Warning: The Spawner can hold a lot of matter and that matter is lost if ever th
 
 ## Nature's Aura
 
-Altar of Birthing - WIP
+Nature's Aura similarly has it's own take on Mob Spawning, and this one doesn't always require the player to have found the mob in the first place. Trouble finding a Parrot friend? Summon one from thin air!
+
+The Altar of Birthing uses a bit of Aura, some items related to the mob in question, and a Spirit of Birthing to summon each mob. Spirits of Birthing themselves are acquired simply by breeding passive animals such as cows and sheep in an area rich in Aura. All that's required to summon the mob is to throw everything down somewhere on the Altar's multiblock structure and wait for the pretty flashing to end.
+
+For some mobs such as Blaze, the process requires items that are only obtained from the mob itself. In these cases the Altar will require a little bit of clever farming to ensure enough items are received to continue the process. A good looting based mob grinder should suffice. 
 
 ## Botania
 
-Cocoon of Caprice - WIP
+Botania doesn't offer much in terms of mob spawning as it largely relies on vanilla mechanics to fuel that need. It does have a few tools to help, however.
+
+First and foremost, the Life Imbuer, which allows a Vanilla Mob Spawner to run with no player nearby. This does require Mana from a Mana Spreader, however.
+
+Secondly, there's the Cocoon of Caprice. Place one of these down and wait a bit and you'll end up with a random baby animal. This can be a great way to find uncommon critters like Rabbits and Foxes. 
+
+Dropping Emeralds or Chorus Fruit on them before they hatch will also influence them to spawn Villagers or Shulkers, respectively. Great way to fuel a Shulk Me Not.
 
 ## Ars Nouveau
 
