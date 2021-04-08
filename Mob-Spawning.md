@@ -71,6 +71,8 @@ Additionally, hatching them in water will result in certain aquatic creatures su
 
 ## Ars Nouveau
 
-Lightning Witch Farm - WIP
+While Ars Nouveau doesn't really offer a Mob Spawner, per se, it is worth mentioning one aspect anyway.
+
+Recall that in Vanilla Lightning can convert certain creatures. Pigs to Pigmen and Villagers to Witches, for instance. Well, Ars Nouveau does allow summoning Lightning bolts and this process can even be automated with a Spell Turret. So it would be possible to build yourself a nice Witch farm, for instance, that uses a standard Vanilla Villager Breeder to supply the villagers for transformation. 
 
 
