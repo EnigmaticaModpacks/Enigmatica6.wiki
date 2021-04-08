@@ -67,6 +67,8 @@ Secondly, there's the Cocoon of Caprice. Place one of these down and wait a bit 
 
 Dropping Emeralds or Chorus Fruit on them before they hatch will also influence them to spawn Villagers or Shulkers, respectively. Great way to fuel a Shulk Me Not.
 
+Additionally, hatching them in water will result in certain aquatic creatures such as Puffer Fish or even Dolphins.
+
 ## Ars Nouveau
 
 Lightning Witch Farm - WIP
