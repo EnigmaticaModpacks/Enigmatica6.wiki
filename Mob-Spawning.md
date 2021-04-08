@@ -33,7 +33,19 @@ Programming it involves creating filled Spawner Cores. Pure cores can be extract
 
 ## RF Tools 
 
-Spawner and Matter Beamers - WIP
+RF Tools Utility provides it's own unique twist on Mob Spawning which uses some form of matter to reconstruct each mob. 
+
+This consists of a few parts. First, the Spawner block itself, above which the mobs will ultimately appear. This needs power and a filled Syringe.
+
+Filled Syringes are obtained quite simply, just punch a mob with a Syringe until it shows that it's full. Do be careful with small animals, as they are likely to die from this procedure if they don't receive prompt medical attention.
+
+Once the Syringe is in place, some extra information is displayed in the Spawner which indicates the matter required to spawn this entity. It generally consists of something related to the mob, some substrate material like dirt or gravel, and some living material. Most raw meat and plants count for this. 
+
+Getting this matter into the Spawner requires another block, the Matter Beamer. Place these down around the Spawner. Position doesn't matter much as they can link up from up to eight blocks away. Right-Click the Matter Beamer with a Smart Wrench and then Right-Click the Spawner to link it. Supply power, a Redstone signal, and the items indicated in the Spawner to begin sending the material. Item's can be piped in.
+
+More Beamers can be used, but they can also be sped up by Infusing them with Dimensional Shards in a Machine Infuser.
+
+Warning: The Spawner can hold a lot of matter and that matter is lost if ever the Syringe is removed. So be careful how you supply it. It may be advisable to only send items in exact batches, for instance. Consider an Immersive Engineering Item Batcher for that.
 
 ## Nature's Aura
 
