@@ -31,6 +31,9 @@ The Mob Crusher then produces mob drops as if the mob were killed by a player, a
 The Mob Duplicator is an old standby that makes a return in modern modded Minecraft. It will forcibly spawn any mob that can be captured in a Mob Imprisonment Tool. Simply right click a mob with one to capture it and then insert the item into the machine to begin. 
 
 ## PneumaticCraft: Repressurized
+
+For a mod with a focus on automation and logistics, it's no surprise that PneumaticCraft has a few tricks up it's sleeve in this matter.
+
 #### Spawner Agitator
 
 For a simple method of automated Spawning, PneumaticCraft has the Spawner Agitator which may be placed on any Vanilla Style Spawner (even those modified by Apotheosis) to cause it to continue spawning with no player present. 
@@ -44,8 +47,10 @@ This is a programmable Spawner that runs on Compressed Air and little else. Give
 Programming it involves creating filled Spawner Cores. Pure cores can be extracted directly from Vanilla Spawners by way of the Spawner Extractor where the type of core will be determined by the type of the Spawner itself. Alternatively they can be filled in a Vacuum Trap. An empty Core is inserted into the Trap and any nearby mobs are sucked in. It takes a fair number of mobs to fill the trap, but it also allows for the creation of mixed Spawner Cores. Perhaps a nice combo Blaze/Witch/Wither Skeleton/Iron Golem Spawner would suit your needs?
 
 ## RF Tools 
-#### Matter Beamer Spawner
+
 RF Tools Utility provides it's own unique twist on Mob Spawning which uses some form of matter to reconstruct each mob. 
+
+#### Matter Beamer and Spawner
 
 This consists of a few parts. First, the Spawner block itself, above which the mobs will ultimately appear. This needs power and a filled Syringe.
 
