@@ -18,6 +18,8 @@ Dark Utilities is a mod practically dedicated to simplifying mob farms. It's vec
 
 ## Industrial Foregoing
 
+Farming plants isn't the only aim of Industrial Foregoing. Animals and mobs alike are on the table here.
+
 #### Mob Slaughter Factory
 
 In the case of Industrial Foregoing, there's the Mob Slaughter Factory and the Mob Crusher. Now, it should be noted that while the Slaughter Factory doesn't produce any drops, it is still vital for progression in the mod as it is the only source for Liquid Meat and Pink Slime.
@@ -46,8 +48,6 @@ Of course, keeping away from mobs in the first place is even better. Craft a Min
 
 Similarly, Miniguns can be placed as fixed turrets and can be set with different filters for what to target. These don't use air, but they're also slower to shoot than an upgraded Guard Drone.
 
-
-
 #### Collection Drones
 
 To go along with both of these, there are Collection Drones which will scan a large area for item drops, pick them up, and deliver them to the inventory it was deployed on. 
@@ -57,6 +57,8 @@ To go along with both of these, there are Collection Drones which will scan a la
 Smart Drones are the next evolution of automated killing in PneumaticCraft. These must be programmed in a Programmer but are far more flexible than their basic cousins. For instance one could be programmed to pick up a highly enchanted sword and kill mobs in an area until the sword is in need of repair. At this point it could drop of the sword for repair at a Pedestals XP Anvil, pick it up once more and continue the slaughter. Another one could be programmed to collect items and XP orbs, dropping those off into your storage system. 
 
 ## Ars Nouveau
+
+With it's system of spells and flexible automation tools, Ars Nouveau can get a surprising number of tasks done with a bit of ingenuity. 
 
 #### Spell Turrets
 
