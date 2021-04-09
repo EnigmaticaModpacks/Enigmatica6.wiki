@@ -72,4 +72,12 @@ With a Mana Condenser nearby the dying mobs will even help generate some of the 
 
 While costly, the above spell can deal with a Wither Skeleton in 2-3 hits. It gives us a nice Looting effect from the Fortune Spells, and the Item Pickup ensures that the items from the kill end up in any inventory directly adjacent to the Spell Turret. 
 
+## Blood Magic
+
+For a mod dealing with blood as a source of energy, one might expect to see more killing going on. While there is some, it's not quite as useful as other methods.
+
+#### Well of Suffering
+
+The Well of Suffering is primarily a method of generating blood or LP for use in other rituals. It works by slowly damaging mobs in it's area of effect and those mobs will eventually die. However, this doesn't count as a player kill, and as a result the mobs don't drop their full loot table or XP. It's effectively as if they've been dropped to their death. So while it can help in getting a rotten flesh or bones, don't expect to build a full mob farm with this. 
+
 # WIP
