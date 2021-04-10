@@ -99,3 +99,22 @@ Astral Sorcery is probably best known for turning you into an unstoppable powerh
 #### Damage Lens
 
 Just pop a Damage Lens on a Crystal Lens and point it in the general direction of mobs for a little mayhem. It does not count as a player kill, but it can still find it's uses in certain farms where that's not important.
+
+#### Discidia Ritual
+
+Of course, things don't stop there. By building up a Discidia Ritual we can create a massive zone of death and mayhem. This one also doesn't provide player kill drops.
+
+## Mekanism
+
+Makanism? Killing things? Isn't it just factories and processing? Not quite.
+
+#### Lasers and Laser Amplifiers
+
+You know that laser you've probably used before to start a Fusion Reactor? The one that you've probably also killed yourself in? Yep. Put it to good use killing mobs instead. 
+
+By themselves the Lasers deal pretty great damage, slaying most mobs in an instant. But for something a little tougher, like the Wither it can take a few seconds. Not bad, but it gets better. Feed the beams into a Laser Amplifier instead and you've got yourself a device capable of outputting a single lethal beam at the push of a button. Don't forget to set the Max output or it'll drain the entire buffer instantly. With some brief testing, a beam of about 350 kFE is capable of taking down the Wither instantly. 
+
+## A Note on Player vs Non-Player Kills
+
+It may seem like a major disadvantage that many of these options don't deal Player damage and therefore don't drop a mobs full loot table. This means no XP, no arrows or armor from Skeletons, no armor from Zombies, and no Blaze Rods from Blaze... But in some farms you may not even want those things. A bone farm that only drops bones means less hassle filtering and voiding other drops. Non Player kills also still result in drops such as Nether Stars, so many of these options are still quite viable for a Wither farm. 
+
