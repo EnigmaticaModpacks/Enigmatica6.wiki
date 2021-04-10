@@ -9,8 +9,11 @@ WIP
 
 #### Altar of the Sea
 
+WIP
 
 #### Splitting
+
+WIP
 
 ## Eidolon 
 #### Soul Enchanter
