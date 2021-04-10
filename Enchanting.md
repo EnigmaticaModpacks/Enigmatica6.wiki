@@ -5,6 +5,9 @@ Let's go over them.
 ## Apotheosis
 Apotheosis heavily tweaks the concepts of Vanilla enchanting, while bringing some extra utility to the process. 
 #### Enhanced Vanilla Enchanting
+
+![2021-04-10_16 12 30](https://user-images.githubusercontent.com/9543430/114283411-9cc4ca80-9a17-11eb-828c-6e64000c9d4b.png)
+
 The first time you place down a Vanilla Enchanting Table, you may notice things are... changed. Eterna? Quanta? Arcana? What are these? Well, think of them as modifiers to your enchanting. 
 
 Eterna increases the basic 'level' of enchanting. Where Vanilla stops at level 30, Apotheosis and it's special bookshelves allow us to go up to level 100, making it possible to reach much higher levels with certain enchants, such as Looting and Fortune. Generally speaking more Eterna is better, but it may become impossible to obtain some enchants at high levels. So playing around with the level of the table can be worthwhile.
@@ -17,9 +20,15 @@ Getting all of these at the levels you desire can be a bit of a puzzle, since ea
 
 #### Altar of the Sea
 
+![2021-04-10_16 09 38](https://user-images.githubusercontent.com/9543430/114283356-53747b00-9a17-11eb-9874-d6adb6dfd168.png)
+
 The Altar of the Sea is a simple recycling method. Have some old unwanted enchanted gear lying around? Rather than tossing them, they can be put to use. Place any four enchanted items on the Altar and they'll be consumed along with some of your own XP to produce an enchanted book with random enchants. The higher the level of enchants on the consumed gear, the higher level the resulting book will be. This does consume the items in the process, not just the enchants on them.
 
 #### Anvil Splitting
+
+![2021-04-10_16 17 01](https://user-images.githubusercontent.com/9543430/114283554-558b0980-9a18-11eb-8e71-c292ca97f539.png)
+
+![2021-04-10_16 17 03](https://user-images.githubusercontent.com/9543430/114283563-5cb21780-9a18-11eb-9133-aae88107cedc.png)
 
 Apotheosis also tweaks Anvils a fair bit, allowing them to be enchanted. Unbreaking on an Anvil is already pretty nice, but two more unique enchants are available too. Splitting and Obliteration. 
 
@@ -34,6 +43,9 @@ The Anvil's level cap has also been removed by Apotheosis. Meaning that items ca
 ## Eidolon 
 #### Soul Enchanter
 
+![2021-04-10_16 19 26](https://user-images.githubusercontent.com/9543430/114283606-92ef9700-9a18-11eb-9ec2-910b4c712b5e.png)
+
+
 The Soul Enchanter's interface may look a bit like the Vanilla Enchanting Table, but bit it functions much differently. 
 First, no bookshelves are required.
 Second, it consumes Soul Shards in place of traditional Lapis. XP is still consumed.
@@ -45,17 +57,31 @@ If the newly shuffled enchants happen to land on an enchant that already exists 
 
 Vanilla limits still apply here, so bear that in mind. Still, it can be a powerful tool for picking exactly the right enchant for the job.
 
-The list may also be reset. Let's say you've gotten a very unlucky re-shuffle that's got Fire Aspect for all three slots. Well, if you don't want that, simply enchant another item with whatever it gets and try the primary item again. The list will reset with each enchanting.
+The list may also be reset if nothing seems interesting. Let's say you've gotten a very unlucky re-shuffle that's got Fire Aspect for all three slots. Well, if you don't want that, simply enchant another item with whatever it gets and try the primary item again. The list will reset with each enchanting.
 
 #### Soul Shards
-These are obtained from the dead through a special ritual that instantly destroys all undead creatures in the area, dropping a single Soul Shard for each mob killed. 
+These are obtained through a special ritual that instantly destroys all undead creatures in the area, dropping a single Soul Shard for each mob killed. 
 
-The ritual itself is simple enough. Place a Brazier and two Stone Hands. The placement doesn't matter much, just that they're all within a few blocks of each other. Right Click a Redstone Dust into each hand and a Bone Meal into the Brazier. Finally, light the Brazier with a Flint and Steel. Once the fancy animation finishes, all of the undead in the area will be killed at once. Combining this with a Skeleton Spawner makes for a very nice little setup for obtaining Soul Shards and the XP needed to use the Soul Enchanter. 
+The ritual itself is simple enough. Place a Brazier and two Stone Hands. The placement doesn't matter much, just that they're all within a few blocks of each other. Right-Click a Redstone Dust into each Hand and a Bone Meal into the Brazier. Finally, light the Brazier with a Flint and Steel. Once the fancy animation finishes, all of the undead in the area will be killed at once. Combining this with a Skeleton Spawner makes for a very nice little setup for obtaining Soul Shards and the XP needed to use the Soul Enchanter. 
+
+See it in Action: https://streamable.com/3dcmsr
 
 ## Botania
 #### Mana Enchanter
 
-WIP
+![2021-04-10_16 59 53](https://user-images.githubusercontent.com/9543430/114284478-3d1ded80-9a1e-11eb-9aec-0fa9fbda55ca.png)
+
+Botania's Mana Enchanter doesn't actually enchant items in the same way as a standard Enchanting Table. Rather, it applies the enchants from books dropped nearby onto the item placed on the altar. The books and their enchants are not consumed in this process, but only the first enchant from each book is applied. It can also apply enchants of any level. Find a Sharpness X book? It'll do that. Lastly, it will not apply enchants to an already enchanted item. 
+
+This process understandably requires a lot of Mana, with the cost increasing based on the number of books being used and the level of the enchants. 
+
+To actually used the Enchanter, build it as shown in the Lexica Botania and Right-Click the Lapis Block to set the multi-block. Set a spark on the new block that has appeared where the Lapis once was to supply mana quickly. Then right click any enchantable item into the altar. 
+
+Next, drop the Enchanted Books you wish to apply on the ground in the Obsidian area and Right-Click the altar once more. A blip sound will be played as it detects and counts each book to apply, then an animation will begin playing. At this point the books may be safely collected without impacting the ritual. 
+
+Once enough Mana has been provided, the animation will end and the newly enchanted item may be retrieved. This process can take a good deal of time if you're attempting to generate mana on-demand, so having pools pre-filled is recommended.
+
+See it in action: https://streamable.com/sbosl3
 
 ## PneumaticCraft
 #### Pressure Chamber Enchanting
