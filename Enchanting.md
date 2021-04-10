@@ -1,4 +1,4 @@
-Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
+Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover it directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
 
 Let's go over them.
 
