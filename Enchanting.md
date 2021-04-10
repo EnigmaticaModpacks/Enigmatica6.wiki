@@ -34,7 +34,23 @@ The Anvil's level cap has also been removed by Apotheosis. Meaning that items ca
 ## Eidolon 
 #### Soul Enchanter
 
-WIP
+The Soul Enchanter's interface may look a bit like the Vanilla Enchanting Table, but bit it functions much differently. 
+First, no bookshelves are required.
+Second, it consumes Soul Shards in place of traditional Lapis. XP is still consumed.
+Third, it only gives one enchant at a time and always starts at level 1 of that enchant. Starts? Yes, you can continue to add enchants to already enchanted gear, as well as level up existing enchants.
+
+Place a sword in there and you'll be presented with a list of three randomly selected enchants. Maybe Sharpness I, Unbreaking I, and Fire Aspect I, for example. Pick one and it'll consume one level of XP and one Soul Shard, apply the enchant, then shuffle the list. 
+
+If the newly shuffled enchants happen to land on an enchant that already exists on the sword, it'll level up that enchant instead. So if we already had Sharpness I on the sword, the table will present Sharpness II as a choice. Applying this costs two levels and one Soul Shard. The level cost is effectively whatever the final level of the enchant is. 
+
+Vanilla limits still apply here, so bear that in mind. Still, it can be a powerful tool for picking exactly the right enchant for the job.
+
+The list may also be reset. Let's say you've gotten a very unlucky re-shuffle that's got Fire Aspect for all three slots. Well, if you don't want that, simply enchant another item with whatever it gets and try the primary item again. The list will reset with each enchanting.
+
+#### Soul Shards
+These are obtained from the dead through a special ritual that instantly destroys all undead creatures in the area, dropping a single Soul Shard for each mob killed. 
+
+The ritual itself is simple enough. Place a Brazier and two Stone Hands. The placement doesn't matter much, just that they're all within a few blocks of each other. Right Click a Redstone Dust into each hand and a Bone Meal into the Brazier. Finally, light the Brazier with a Flint and Steel. Once the fancy animation finishes, all of the undead in the area will be killed at once. Combining this with a Skeleton Spawner makes for a very nice little setup for obtaining Soul Shards and the XP needed to use the Soul Enchanter. 
 
 ## Botania
 #### Mana Enchanter
