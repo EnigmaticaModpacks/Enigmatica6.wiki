@@ -82,6 +82,9 @@ Once enough Mana has been provided, the animation will end and the newly enchant
 See it in action: https://streamable.com/sbosl3
 
 ## PneumaticCraft
+
+![2021-04-10_18 15 38](https://user-images.githubusercontent.com/9543430/114285918-d520d480-9a28-11eb-8d9b-391211ecea02.png)
+
 #### Pressure Chamber Enchanting
 
 The Pressure Chamber is a versatile crafting tool and has special support for enchanting. Insert any enchantable item and any enchanted book and it will attempt to transfer one enchant from the book to the item. The enchant is simply moved over, leaving any remaining enchants on the book or converting it to a regular book if it has moved the last enchant. This method does respect what enchants can go on an item, but it also preserves levels that are beyond vanilla limits. So it can easily place Sharpness X on a sword, but not on a bow.
@@ -105,6 +108,17 @@ WIP
 
 ## Ars Nouveau
 #### Enchanting Apparatus
+
+
+![2021-04-10_18 38 51](https://user-images.githubusercontent.com/9543430/114286378-19fa3a80-9a2c-11eb-9bb6-685d5a5721b0.png)
+
+One of the primary crafting mechanics for Ars Nouveau, the Enchanting Apparatus also serves to apply a very special enchant to any item. Sticks, cobble, armor, tools. Anything.
+
+The Reactive enchant is effectively a way to place any spell the item. The spell will be randomly cast whenever the item is used, or in the case of armor, whenever you are struck.
+
+This means that armor could be enchanted to cast Launch, for instance, to toss mobs or players away that are bothering you. A pick could be given a light spell so that lights are randomly placed while mining. A sword could be given a heavily amplified Harm spell so that it randomly causes massive damage. There's a lot of flexibility here, so take the time to explore and test. 
+
+The recipes used to make this enchant are shown in the Worn Notebook. Be prepared to supply a substantial amount of mana for the highest tier. 
 
 WIP
 
