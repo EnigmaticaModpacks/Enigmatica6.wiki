@@ -17,15 +17,19 @@ Getting all of these at the levels you desire can be a bit of a puzzle, since ea
 
 #### Altar of the Sea
 
-WIP
+The Altar of the Sea is a simple recycling method. Have some old unwanted enchanted gear lying around? Rather than tossing them, they can be put to use. Place any four enchanted items on the Altar and they'll be consumed along with some of your own XP to produce an enchanted book with random enchants. The higher the level of enchants on the consumed gear, the higher level the resulting book will be. This does consume the items in the process, not just the enchants on them.
 
 #### Anvil Splitting
 
-WIP
+Apotheosis also tweaks Anvils a fair bit, allowing them to be enchanted. Unbreaking on an Anvil is already pretty nice, but two more unique enchants are available too. Splitting and Obliteration. 
+
+An Anvil enchanted with Splitting will cause an enchanted book with multiple enchants on it to be split apart into multiple books, each with a single enchant on it. This process can fail, causing enchants to be lost, but that chance is reduced with higher levels of the enchant.
+
+Similarly the Obliteration enchant causes a book with a single enchant on it to be split into two lower level enchants. So Looting III would become two Looting II books instead. This also has a chance of failure, however. 
 
 #### Anvil Combining
 
-WIP
+The Anvil's level cap has also been removed by Apotheosis. Meaning that items can be combined well beyond the Vanilla limit of 35 levels. Combining this with the various other methods of manipulating enchants discussed below can be a great way to obtain enchanting levels that are otherwise unobtainable, like Looting VII or Sharpness VII. This can become very costly in terms of XP, however, sometimes costing 100 levels or more. To get those sorts of levels will require not only a decent [mob farm](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning), but also some [special tools](https://github.com/NillerMedDild/Enigmatica6/wiki/Farm-XP) provided by Apotheosis and other mods.
 
 ## Eidolon 
 #### Soul Enchanter
