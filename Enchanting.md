@@ -76,3 +76,10 @@ WIP
 #### Enchantment Extractor
 
 WIP
+
+## Astral Sorcery
+#### Starlight Enchanting Table
+
+WIP 
+
+#### Resplendent Prism
