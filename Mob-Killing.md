@@ -80,4 +80,22 @@ For a mod dealing with blood as a source of energy, one might expect to see more
 
 The Well of Suffering is primarily a method of generating blood or LP for use in other rituals. It works by slowly damaging mobs in it's area of effect and those mobs will eventually die. However, this doesn't count as a player kill, and as a result the mobs don't drop their full loot table or XP. It's effectively as if they've been dropped to their death. So while it can help in getting a rotten flesh or bones, don't expect to build a full mob farm with this. 
 
-# WIP
+## Botania
+
+Despite it's automation centric nature, Botania doesn't offer much for automated mob killing. Not that would be very useful in a mob farm, at least. It's got a couple options to help keep them at bay, however.
+
+#### Mana Lens: Damaging
+
+Mana Spreaders can be converted to many different uses, including turning them into glowy lasers of death. Sadly, this won't result in player kills and therefore it's of limited use in automation. They're still quite fun on a hand held Mana Blaster, though, and equally amusing to launch towards a Tiny Planet to turn the death beam into a spiraling death beam.
+
+#### Livingwood Avatar and the Rod of the Unstable Reservoir
+
+These handy little guys can activate a variety of Botania's Rods to perform tasks at the cost of Mana. This includes Rod's of the Unstable Reservoir to rain down magic lasers from the sky. Sadly, this also doesn't count as a player kill, so they're more useful as a fixed defense than for a mob farm.
+
+## Astral Sorcery
+
+Astral Sorcery is probably best known for turning you into an unstoppable powerhouse, but it does offer some nifty little tricks with it's starlight beams.
+
+#### Damage Lens
+
+Just pop a Damage Lens on a Crystal Lens and point it in the general direction of mobs for a little mayhem. It does not count as a player kill, but it can still find it's uses in certain farms where that's not important.
