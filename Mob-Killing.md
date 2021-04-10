@@ -1,6 +1,6 @@
-Stick 'em with the pointy end, or so they say.
+Stick 'em with the pointy end, or so they say. But why does it have to be _me_ doing the sticking? 
 
-But why does it have to be _me_ doing the sticking? Well, it doesn't!
+Well, it doesn't!
 
 Below we'll discuss some of the options in the pack for automatically killing mobs. 
 
