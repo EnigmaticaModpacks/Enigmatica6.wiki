@@ -3,8 +3,9 @@ Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Ench
 Let's go over them.
 
 ## Apotheosis
-Apotheosis heavily tweaks the concepts of Vanilla enchanting, while bringing some extra utility to the process. 
 #### Enhanced Vanilla Enchanting
+
+Apotheosis heavily tweaks the concepts of Vanilla enchanting, while bringing some extra utility to the process. 
 
 ![2021-04-10_16 12 30](https://user-images.githubusercontent.com/9543430/114283411-9cc4ca80-9a17-11eb-828c-6e64000c9d4b.png)
 
@@ -26,9 +27,7 @@ The Altar of the Sea is a simple recycling method. Have some old unwanted enchan
 
 #### Anvil Splitting
 
-![2021-04-10_16 17 01](https://user-images.githubusercontent.com/9543430/114283554-558b0980-9a18-11eb-8e71-c292ca97f539.png)
-
-![2021-04-10_16 17 03](https://user-images.githubusercontent.com/9543430/114283563-5cb21780-9a18-11eb-9133-aae88107cedc.png)
+![2021-04-10_16 16 12](https://user-images.githubusercontent.com/9543430/114284898-19a87200-9a21-11eb-90b6-73c914dad208.png)
 
 Apotheosis also tweaks Anvils a fair bit, allowing them to be enchanted. Unbreaking on an Anvil is already pretty nice, but two more unique enchants are available too. Splitting and Obliteration. 
 
@@ -44,7 +43,6 @@ The Anvil's level cap has also been removed by Apotheosis. Meaning that items ca
 #### Soul Enchanter
 
 ![2021-04-10_16 19 26](https://user-images.githubusercontent.com/9543430/114283606-92ef9700-9a18-11eb-9ec2-910b4c712b5e.png)
-
 
 The Soul Enchanter's interface may look a bit like the Vanilla Enchanting Table, but bit it functions much differently. 
 First, no bookshelves are required.
@@ -86,11 +84,11 @@ See it in action: https://streamable.com/sbosl3
 ## PneumaticCraft
 #### Pressure Chamber Enchanting
 
-WIP
+The Pressure Chamber is a versatile crafting tool and has special support for enchanting. Insert any enchantable item and any enchanted book and it will attempt to transfer one enchant from the book to the item. The enchant is simply moved over, leaving any remaining enchants on the book or converting it to a regular book if it has moved the last enchant. This method does respect what enchants can go on an item, but it also preserves levels that are beyond vanilla limits. So it can easily place Sharpness X on a sword, but not on a bow.
 
 #### Pressure Chamber Disenchanting
 
-WIP
+By placing a Vacuum Pump between a Compressor and a Pressure Chamber, we can extract all of the air from the Chamber and create a nice vacuum. This has the opposite effect on enchanted books and items alike, pulling the enchantments off one at a time and moving them to a regular book. This can be a great way to get an unwanted enchant off of an item by cycling the item through until the unwanted enchant is removed, then re-applying the enchants that were removed but still desired. 
 
 ## Pedestals
 #### EXP Anvil
