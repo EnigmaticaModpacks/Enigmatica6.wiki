@@ -19,6 +19,7 @@
     - [Mob Spawning](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning)
     - [Mob Killing](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Killing)
     - [Enchanting](https://github.com/NillerMedDild/Enigmatica6/wiki/Enchanting)
+    - [Ore Generation and Quarrying](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying)
 
 
 
