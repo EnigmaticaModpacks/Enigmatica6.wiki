@@ -2,6 +2,17 @@ Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Ench
 
 Let's go over them.
 
+### Table of Contents
+- [Apotheosis](#apotheosis)
+    - [Enhanced Vanilla Enchanting](#enhanced-vanilla-enchanting)
+    - [Altar of the Sea](#altar-of-the-sea)
+    - [Anvil Splitting](#anvil-splitting)
+    - [Anvil Combining](#anvil-combining)
+- [](#)
+- [](#)
+- [](#)
+
+
 ## Apotheosis
 #### Enhanced Vanilla Enchanting
 
