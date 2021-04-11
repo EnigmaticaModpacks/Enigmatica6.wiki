@@ -9,8 +9,8 @@
   * [Heat Frames](#heat-frames)
 - [Advanced Compressors](#advanced-compressors-1)
   * [Air Grate Tube Modules](#air-grate-tube-modules)
-  * [Disclaimer:](#disclaimer-)
-
+  * [Disclaimer](#disclaimer)
+***
 Besides pressure and explosions, PneumaticCraft has another major mechanic that raises more than a few questions: Heat Management. 
 
 Some blocks will heat up on use and become less efficient, others only work above certain temperatures, and others still need to be cooled below ambient heat to work. Let's take a look at the ways to handle all of this.
