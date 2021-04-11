@@ -1,17 +1,10 @@
 ##### Table of Contents
 - [Endoflames](#endoflames)
-    + [The Setup:](#the-setup-)
-    + [The Setup:](#the-setup--1)
 - [Rosa Arcana](#rosa-arcana)
-    + [The Setup:](#the-setup--2)
 - [Gourmaryllis](#gourmaryllis)
-    + [The Setup:](#the-setup--3)
 - [Entropinnyum](#entropinnyum)
-    + [The Setup:](#the-setup--4)
     + [View from above:](#view-from-above-)
-    + [The Setup](#the-setup)
 - [Dandelifeon](#dandelifeon)
-    + [The Setup:](#the-setup--5)
 
 Let's talk about mana, shall we? 
 
