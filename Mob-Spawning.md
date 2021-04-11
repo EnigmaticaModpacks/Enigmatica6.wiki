@@ -1,3 +1,22 @@
+##### Table of Contents
+- [Apotheosis](#apotheosis)
+    + [Custom Spawners](#custom-spawners)
+- [Industrial Foregoing](#industrial-foregoing)
+    + [Mechanical Dirt](#mechanical-dirt)
+    + [Mob Duplicator](#mob-duplicator)
+- [PneumaticCraft: Repressurized](#pneumaticcraft--repressurized)
+    + [Spawner Agitator](#spawner-agitator)
+    + [Pressurized Spawner](#pressurized-spawner)
+- [RF Tools](#rf-tools)
+    + [Matter Beamer and Spawner](#matter-beamer-and-spawner)
+- [Nature's Aura](#nature-s-aura)
+    + [Altar of Birthing](#altar-of-birthing)
+- [Botania](#botania)
+    + [Life Imbuer](#life-imbuer)
+    + [Cocoon of Caprice](#cocoon-of-caprice)
+- [Ars Nouveau](#ars-nouveau)
+    + [Mob Transmutation](#mob-transmutation)
+
 Mob Spawning in Vanilla is relegated to a few basic techniques, mostly dealing with dark rooms and fancy tricks to limit where things can spawn.
 
 Modded, however, often takes a much more... direct approach. So let's cover some of our options in this pack. 
