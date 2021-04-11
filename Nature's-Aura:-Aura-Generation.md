@@ -11,7 +11,7 @@
 - [Offshoot Observer](#offshoot-observer)
   * [The Setup](#the-setup-1)
     + [What we need:](#what-we-need--1)
-
+***
 Doing much of anything with Nature's Aura requires consuming, well, Aura. Unlike coal for a furnace, Aura is simply everywhere and can be depleted with too much use.
 
 Generating Aura, therefore, is essential. But some find the task a little daunting. Where to start?
