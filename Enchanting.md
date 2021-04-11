@@ -2,18 +2,61 @@ Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Ench
 
 Let's go over them.
 
-### Table of Contents
+
+
+#####  [Table of Contents](#table-of-contents)
+
 - [Apotheosis](#apotheosis)
-    - [Enhanced Vanilla Enchanting](#enhanced-vanilla-enchanting)
-    - [Altar of the Sea](#altar-of-the-sea)
-    - [Anvil Splitting](#anvil-splitting)
-    - [Anvil Combining](#anvil-combining)
-- [](#)
-- [](#)
-- [](#)
+
+  + [Enhanced Vanilla Enchanting](#enhanced-vanilla-enchanting)
+  + [Altar of the Sea](#altar-of-the-sea)
+  + [Anvil Splitting](#anvil-splitting)
+  + [Anvil Combining](#anvil-combining)
+
+- [Eidolon](#eidolon)
+
+  + [Soul Enchanter](#soul-enchanter)
+  + [Soul Shards](#soul-shards)
+
+- [Botania](#botania)
+
+  + [Mana Enchanter](#mana-enchanter)
+
+- [PneumaticCraft](#pneumaticcraft)
+
+  + [Pressure Chamber Enchanting](#pressure-chamber-enchanting)
+  + [Pressure Chamber Disenchanting](#pressure-chamber-disenchanting)
+
+- [Pedestals](#pedestals)
+
+  + [EXP Anvil](#exp-anvil)
+  + [EXP Enchanter](#exp-enchanter)
+
+  * [Obtaining XP](#obtaining-xp)
+    + [EXP Grindstone](#exp-grindstone)
+    + [Fluid to XP Conversion](#fluid-to-xp-conversion)
+    + [EXP Magnet](#exp-magnet)
+
+- [Ars Nouveau](#ars-nouveau)
+
+  + [Enchanting Apparatus](#enchanting-apparatus)
+
+- [Industrial Foregoing](#industrial-foregoing)
+
+  + [Enchantment Factory](#enchantment-factory)
+  + [Enchantment Applicator](#enchantment-applicator)
+  + [Enchantment Extractor](#enchantment-extractor)
+
+- [Astral Sorcery](#astral-sorcery)
+
+  + [Starlight Enchanting Table](#starlight-enchanting-table)
+  + [Resplendent Prism](#resplendent-prism)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## Apotheosis
+
 #### Enhanced Vanilla Enchanting
 
 Apotheosis heavily tweaks the concepts of Vanilla enchanting, while bringing some extra utility to the process. 
@@ -51,6 +94,7 @@ Similarly the Obliteration enchant causes a book with a single enchant on it to 
 The Anvil's level cap has also been removed by Apotheosis. Meaning that items can be combined well beyond the Vanilla limit of 35 levels. Combining this with the various other methods of manipulating enchants discussed below can be a great way to obtain enchanting levels that are otherwise unobtainable, like Looting VII or Sharpness VII. This can become very costly in terms of XP, however, sometimes costing 100 levels or more. To get those sorts of levels will require not only a decent [mob farm](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning), but also some [special tools](https://github.com/NillerMedDild/Enigmatica6/wiki/Farm-XP) provided by Apotheosis and other mods.
 
 ## Eidolon 
+
 #### Soul Enchanter
 
 ![2021-04-10_16 19 26](https://user-images.githubusercontent.com/9543430/114283606-92ef9700-9a18-11eb-9ec2-910b4c712b5e.png)
@@ -69,6 +113,7 @@ Vanilla limits still apply here, so bear that in mind. Still, it can be a powerf
 The list may also be reset if nothing seems interesting. Let's say you've gotten a very unlucky re-shuffle that's got Fire Aspect for all three slots. Well, if you don't want that, simply enchant another item with whatever it gets and try the primary item again. The list will reset with each enchanting.
 
 #### Soul Shards
+
 These are obtained through a special ritual that instantly destroys all undead creatures in the area, dropping a single Soul Shard for each mob killed. 
 
 The ritual itself is simple enough. Place a Brazier and two Stone Hands. The placement doesn't matter much, just that they're all within a few blocks of each other. Right-Click a Redstone Dust into each Hand and a Bone Meal into the Brazier. Finally, light the Brazier with a Flint and Steel. Once the fancy animation finishes, all of the undead in the area will be killed at once. Combining this with a Skeleton Spawner makes for a very nice little setup for obtaining Soul Shards and the XP needed to use the Soul Enchanter. 
@@ -76,6 +121,7 @@ The ritual itself is simple enough. Place a Brazier and two Stone Hands. The pla
 See it in Action: https://streamable.com/3dcmsr
 
 ## Botania
+
 #### Mana Enchanter
 
 ![2021-04-10_16 59 53](https://user-images.githubusercontent.com/9543430/114284478-3d1ded80-9a1e-11eb-9aec-0fa9fbda55ca.png)
@@ -105,6 +151,7 @@ The Pressure Chamber is a versatile crafting tool and has special support for en
 By placing a Vacuum Pump between a Compressor and a Pressure Chamber, we can extract all of the air from the Chamber and create a nice vacuum. This has the opposite effect on enchanted books and items alike, pulling the enchantments off one at a time and moving them to a regular book. This can be a great way to get an unwanted enchant off of an item by cycling the item through until the unwanted enchant is removed, then re-applying the enchants that were removed but still desired. 
 
 ## Pedestals
+
 #### EXP Anvil
 
 ![2021-04-10_22 13 55](https://user-images.githubusercontent.com/9543430/114289994-1fff1400-9a4a-11eb-8b2d-ef6df49b6d0d.png)
@@ -122,13 +169,13 @@ Normally, this combination ends at Vanilla limits. However if Diamonds are suppl
 The EXP Enchanter is set up similarly to a Vanilla Enchanting Table, meaning it needs book shelves around it to give it power. Any modded item that counts as a standard bookshelf will do, however. Including things like Botania Pylons and Quark Candles. Shelves may be placed three high and all around.
 
 | Block          | Power |
-|----------------|-------|
-| Quark Candle   |   1   |
-| Bookshelf      |   2   |
-| Mana Pylon     |   16  |
-| Natura Pylon   |   30  |
-| Gaia Pylon     |   30  |
-| Alfsteel Pylon |   30  |
+| -------------- | ----- |
+| Quark Candle   | 1     |
+| Bookshelf      | 2     |
+| Mana Pylon     | 16    |
+| Natura Pylon   | 30    |
+| Gaia Pylon     | 30    |
+| Alfsteel Pylon | 30    |
 
 Note: Apotheosis Bookshelves are incompatible, but all bookshelf variants from other mods work fine.
 
@@ -137,9 +184,11 @@ To get it working, link the EXP Enchanter to your Pedestals Network so that XP i
 It's important to note that the Enchanter will always attempt to enchant at it's maximum level of power provided from shelves, so if you exceed it's hard cap of 105 levels of power, it won't be able to enchant anything at all. The above setup is at the maximum power level, but this isn't the only way to achieve it. Six Mana Pylons, four Shelves, and a Candle would also get you there. With only bookshelves, the max one could reach would be 96. 
 
 ### Obtaining XP
+
 Since the above methods all require some amount of XP, it should be noted how to actually get XP into the Pedestals network. There are currently three ways.
 
 #### EXP Grindstone
+
 Like a Vanilla Grindstone, this will remove all enchants from any items it processes. The XP created in the process is not tossed on the ground, however, but stored in the Pedestal where it can be sent to an EXP Tank Pedestal. This doesn't return much XP, however.
 
 #### Fluid to XP Conversion
@@ -151,6 +200,7 @@ A Pedestal with a Fluid to XP Conversion upgrade can be placed on a fluid tank c
 An EXP Magnet Pedestal will absorb XP orbs from the world or from players standing too close to it. This would be an ideal way to collect XP from a mob farm using an Auto Attacker Upgrade, for instance. 
 
 ## Ars Nouveau
+
 #### Enchanting Apparatus
 
 ![2021-04-10_18 38 51](https://user-images.githubusercontent.com/9543430/114286378-19fa3a80-9a2c-11eb-9bb6-685d5a5721b0.png)
@@ -166,6 +216,7 @@ The recipes used to make this enchant are shown in the Worn Notebook. Be prepare
 WIP
 
 ## Industrial Foregoing
+
 #### Enchantment Factory
 
 WIP
@@ -179,6 +230,7 @@ WIP
 WIP
 
 ## Astral Sorcery
+
 #### Starlight Enchanting Table
 
 WIP 
