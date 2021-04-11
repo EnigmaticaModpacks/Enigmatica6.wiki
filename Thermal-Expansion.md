@@ -1,10 +1,10 @@
 ##### Table of Contents
-
-  * [Stirling Dynamo](#stirling-dynamo)
-  * [Magmatic Dynamo](#magmatic-dynamo)
-  * [Compression Dynamo](#compression-dynamo)
-  * [Lapidary Dynamo](#lapidary-dynamo)
-  * [Numismatic Dynamo](#numismatic-dynamo)
+  * [Dynamos](#dynamos)
+    + [Stirling Dynamo](#stirling-dynamo)
+    + [Magmatic Dynamo](#magmatic-dynamo)
+    + [Compression Dynamo](#compression-dynamo)
+    + [Lapidary Dynamo](#lapidary-dynamo)
+    + [Numismatic Dynamo](#numismatic-dynamo)
   * [Rates](#rates)
   * [Augments and Integral Components](#augments-and-integral-components)
     + [Base (100% Efficiency)](#base--100--efficiency-)
@@ -15,6 +15,7 @@
 
 Some of Thermal Expansion's Dynamos have been given a significant boost in terms of FE generation. They are the slow burn, high efficiency generators of the pack.
 
+## Dynamos
 
 ### Stirling Dynamo
 The entry level dynamo, this burns any furnace fuel. To keep it in line with other furnace type generators, no changes have been made to it's output.
