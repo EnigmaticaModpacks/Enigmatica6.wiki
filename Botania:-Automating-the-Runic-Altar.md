@@ -1,7 +1,6 @@
 ##### Table of Contents
 - [Runic Altar](#runic-altar)
   * [Refined Storage Crafting](#refined-storage-crafting)
-    + [The Setup:](#the-setup-)
 ***
 
 ## Runic Altar
