@@ -129,7 +129,7 @@ Expanding our setup out to 9 Heat Sinks with a single Air Grate brings our Compr
 
 ![2021-04-01_07 40 44](https://user-images.githubusercontent.com/9543430/113289230-f44b9380-92bd-11eb-8ca5-a0f808d7766d.png)
 
-OF course, nothing is stopping us from pointing more Air Grates at this setup. Or from re-configuring it so the Air Grates come into contact with more Heat Sinks. The setup shown below, for example, gets us to 49C with only five Heat Sinks. Each one is being cooled by the same air grate. 
+Of course, nothing is stopping us from pointing more Air Grates at this setup. Or from re-configuring it so the Air Grates come into contact with more Heat Sinks. The setup shown below, for example, gets us to 49C with only five Heat Sinks. Each one is being cooled by the same air grate. 
 
 ![2021-04-01_07 46 49](https://user-images.githubusercontent.com/9543430/113289655-7b007080-92be-11eb-8e07-dc09ba80585f.png)
 
