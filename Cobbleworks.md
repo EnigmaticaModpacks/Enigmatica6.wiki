@@ -8,6 +8,13 @@ This is done with four new types of stone gen.
 
 These systems work similarly to Vanilla Cobble and Smooth Stone Generators, however they use a Catalyst to determine what item(s) will be produced.
 
+##### Table of Contents
+- [Cobble Generator](#cobble-generator)
+- [Stone Generator](#stone-generator)
+  * [Warning](#warning)
+- [Available Cobbleworks Blocks](#available-cobbleworks-blocks)
+
+
 ## Cobble Generator
 
 In order for the Cobble generator to work, lava must flow into the side of a water block (flowing or source). The block under the point where they meet determines what is generated. Below, the use of a Block of Iron makes this a Random Cobble Gen, and each new 'cobble' it produces will be picked randomly from a list of cobbles. 
