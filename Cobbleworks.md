@@ -1,3 +1,10 @@
+##### Table of Contents
+- [Cobble Generator](#cobble-generator)
+- [Stone Generator](#stone-generator)
+  * [Warning](#warning)
+- [Available Cobbleworks Blocks](#available-cobbleworks-blocks)
+***
+
 World Generation is highly customized in Enigmatica and as a result not all stone types are available in world. To compensate, [CobbleGenRandomizer](https://www.curseforge.com/minecraft/mc-mods/cobblegenrandomizer) is used to facilitate obtaining them.
 
 This is done with four new types of stone gen. 
@@ -7,13 +14,6 @@ This is done with four new types of stone gen.
 4. Targeted Stone Generator
 
 These systems work similarly to Vanilla Cobble and Smooth Stone Generators, however they use a Catalyst to determine what item(s) will be produced.
-
-##### Table of Contents
-- [Cobble Generator](#cobble-generator)
-- [Stone Generator](#stone-generator)
-  * [Warning](#warning)
-- [Available Cobbleworks Blocks](#available-cobbleworks-blocks)
-
 
 ## Cobble Generator
 
