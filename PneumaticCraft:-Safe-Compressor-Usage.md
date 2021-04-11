@@ -1,3 +1,8 @@
+##### Table of Contents
+- [The Pressure Chamber](#the-pressure-chamber)
+- [Compressing Air and Basic Control](#compressing-air-and-basic-control)
+- [Advanced Redstone Control](#advanced-redstone-control)
+
 Generating 'power' or compressed air in PneumaticCraft (PNC) involves a little bit more planning and thought compared to basic FE generators. This coupled with the fact that machines will burst if over pressure tends to frighten some folks away. 
 
 Worry not. This can be done safely. Let's demystify this a bit. 
