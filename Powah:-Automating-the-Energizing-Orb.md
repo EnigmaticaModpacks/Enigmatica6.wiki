@@ -1,3 +1,14 @@
+##### Table of Contents
+- [Early Game Batch Crafting](#early-game-batch-crafting)
+    + [What we need:](#what-we-need-)
+  * [The Setup](#the-setup)
+- [Automation with Refined Storage](#automation-with-refined-storage)
+  * [The Setup](#the-setup-1)
+    + [What we need:](#what-we-need--1)
+- [Alternatives](#alternatives)
+  * [The Setup](#the-setup-2)
+    + [What we need:](#what-we-need--2)
+
 The Energizing Orb from Powah represents an automation challenge that is used in a few mods: Insert a precise number of items and provide power. The trick being the precision, since the machine can hold more than most recipes want.
 
 The question comes up regularly on how to automate this simply. Let's go over a few options.
