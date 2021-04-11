@@ -96,19 +96,51 @@ By placing a Vacuum Pump between a Compressor and a Pressure Chamber, we can ext
 ## Pedestals
 #### EXP Anvil
 
-WIP
+![2021-04-10_22 13 55](https://user-images.githubusercontent.com/9543430/114289994-1fff1400-9a4a-11eb-8b2d-ef6df49b6d0d.png)
+
+The EXP Anvil is a handy device that works like an automated Vanilla Anvil and can be used both to combine enchants and repair tools. For repairing tools, only EXP Anvil itself and XP is required. Items placed in the barrel below the Pedestal are automatically drawn into it and repaired. 
+
+For Combining, however, the four extra blue pedestals are needed. By placing enchanted books on these pedestals and then placing an item in the Barrel, the enchanted books will be applied to the item as it is drawn up through the central Pedestal. Any same level enchants will be combined up to the next level in the process.
+
+Normally, this combination ends at Vanilla limits. However if Diamonds are supplied in one of the outer Pedestals as shown above, then same level enchants may be combined beyond the Vanilla limits up to an XP cost of 105 levels. For example, Fortune VIII would be available this way. Higher combinations require more diamonds and XP. 
 
 #### EXP Enchanter
 
-WIP
+![2021-04-10_21 42 29](https://user-images.githubusercontent.com/9543430/114289499-63f01a00-9a46-11eb-952d-b27f5bb58dbc.png)
+
+The EXP Enchanter is set up similarly to a Vanilla Enchanting Table, meaning it needs book shelves around it to give it power. Any modded item that counts as a standard bookshelf will do, however. Including things like Botania Pylons and Quark Candles. Shelves may be placed three high and all around.
+
+| Block          | Power |
+|----------------|-------|
+| Quark Candle   |   1   |
+| Bookshelf      |   2   |
+| Mana Pylon     |   16  |
+| Natura Pylon   |   30  |
+| Gaia Pylon     |   30  |
+| Alfsteel Pylon |   30  |
+
+Note: Apotheosis Bookshelves are incompatible, but all bookshelf variants from other mods work fine.
+
+To get it working, link the EXP Enchanter to your Pedestals Network so that XP is being transferred to it. If it has sufficient XP, it will automatically pull any items from the inventory it's placed on, enchant them, and display them in the Pedestal. From there they can be easily sent to another Pedestal and Exported. In the setup above, un-enchanted items go into the right most barrel and come out enchanted in the left most barrel. 
+
+It's important to note that the Enchanter will always attempt to enchant at it's maximum level of power provided from shelves, so if you exceed it's hard cap of 105 levels of power, it won't be able to enchant anything at all. The above setup is at the maximum power level, but this isn't the only way to achieve it. Six Mana Pylons, four Shelves, and a Candle would also get you there. With only bookshelves, the max one could reach would be 96. 
+
+### Obtaining XP
+Since the above methods all require some amount of XP, it should be noted how to actually get XP into the Pedestals network. There are currently three ways.
 
 #### EXP Grindstone
+Like a Vanilla Grindstone, this will remove all enchants from any items it processes. The XP created in the process is not tossed on the ground, however, but stored in the Pedestal where it can be sent to an EXP Tank Pedestal. This doesn't return much XP, however.
 
-WIP
+#### Fluid to XP Conversion
+
+A Pedestal with a Fluid to XP Conversion upgrade can be placed on a fluid tank containing Essence, Memory Essence, or Lava to convert those fluids into stored XP. Lava is very inefficient, but Essence and Memory Essence work quite well, allowing this to be paired with Industrial Foregoing, Modular Routers, or PneumaticCraft with ease.
+
+#### EXP Magnet
+
+An EXP Magnet Pedestal will absorb XP orbs from the world or from players standing too close to it. This would be an ideal way to collect XP from a mob farm using an Auto Attacker Upgrade, for instance. 
 
 ## Ars Nouveau
 #### Enchanting Apparatus
-
 
 ![2021-04-10_18 38 51](https://user-images.githubusercontent.com/9543430/114286378-19fa3a80-9a2c-11eb-9bb6-685d5a5721b0.png)
 
