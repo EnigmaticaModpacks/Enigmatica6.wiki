@@ -1,3 +1,16 @@
+##### Table of Contents
+
+  * [Stirling Dynamo](#stirling-dynamo)
+  * [Magmatic Dynamo](#magmatic-dynamo)
+  * [Compression Dynamo](#compression-dynamo)
+  * [Lapidary Dynamo](#lapidary-dynamo)
+  * [Numismatic Dynamo](#numismatic-dynamo)
+  * [Rates](#rates)
+  * [Augments and Integral Components](#augments-and-integral-components)
+    + [Base (100% Efficiency)](#base--100--efficiency-)
+    + [3x Auxiliary Reaction Chambers (73% Efficiency)](#3x-auxiliary-reaction-chambers--73--efficiency-)
+    + [3x Multi-Cycle Injectors (133% Efficiency)](#3x-multi-cycle-injectors--133--efficiency-)
+
 # Developer Notes
 
 Some of Thermal Expansion's Dynamos have been given a significant boost in terms of FE generation. They are the slow burn, high efficiency generators of the pack.
