@@ -1,3 +1,9 @@
+##### Table of Contents
+- [Runic Altar](#runic-altar)
+  * [Refined Storage Crafting](#refined-storage-crafting)
+    + [The Setup:](#the-setup-)
+***
+
 ## Runic Altar
 ![2021-04-03_23 59 06](https://user-images.githubusercontent.com/9543430/113498185-a1015d00-94d8-11eb-9d89-cd9f31520714.png)
 
