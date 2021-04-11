@@ -1,5 +1,5 @@
 ##### Table of Contents
-- [The Setup:](#the-setup-)
+- [The Setup](#the-setup)
     + [Modular Router A](#modular-router-a)
     + [Modular Router B](#modular-router-b)
     + [Modular Router C](#modular-router-c)
