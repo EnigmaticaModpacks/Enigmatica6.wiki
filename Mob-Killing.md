@@ -1,3 +1,31 @@
+##### Table of Contents
+- [Pedestals](#pedestals)
+    + [Auto Attacker](#auto-attacker)
+- [Dark Utilities](#dark-utilities)
+    + [Player Trap](#player-trap)
+- [Industrial Foregoing](#industrial-foregoing)
+    + [Mob Slaughter Factory](#mob-slaughter-factory)
+    + [Mob Crusher](#mob-crusher)
+- [PneumaticCraft](#pneumaticcraft)
+    + [Guard Drone](#guard-drone)
+    + [Turrets](#turrets)
+    + [Collection Drones](#collection-drones)
+    + [Smart Drones](#smart-drones)
+- [Ars Nouveau](#ars-nouveau)
+    + [Spell Turrets](#spell-turrets)
+    + [Example Spell](#example-spell)
+- [Blood Magic](#blood-magic)
+    + [Well of Suffering](#well-of-suffering)
+- [Botania](#botania)
+    + [Mana Lens: Damaging](#mana-lens--damaging)
+    + [Livingwood Avatar and the Rod of the Unstable Reservoir](#livingwood-avatar-and-the-rod-of-the-unstable-reservoir)
+- [Astral Sorcery](#astral-sorcery)
+    + [Damage Lens](#damage-lens)
+    + [Discidia Ritual](#discidia-ritual)
+- [Mekanism](#mekanism)
+    + [Lasers and Laser Amplifiers](#lasers-and-laser-amplifiers)
+- [A Note on Player vs Non-Player Kills](#a-note-on-player-vs-non-player-kills)
+
 Stick 'em with the pointy end, or so they say. But why does it have to be _me_ doing the sticking? 
 
 Well, it doesn't!
