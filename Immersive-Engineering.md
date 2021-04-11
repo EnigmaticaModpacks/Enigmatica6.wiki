@@ -3,7 +3,7 @@
   * [Windmills](#windmills)
   * [Water Wheels](#water-wheels)
   * [Diesel Generator](#diesel-generator)
-
+***
 # Developer Notes
 
 Immersive Engineering's Power remains largely unchanged at this time and serve as cheap entry level power options. 
