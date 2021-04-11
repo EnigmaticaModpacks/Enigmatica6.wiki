@@ -1,59 +1,39 @@
-Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover it directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
 
-Let's go over them.
-
-
-
-#####  [Table of Contents](#table-of-contents)
-
+##### Table of Contents
 - [Apotheosis](#apotheosis)
-
   + [Enhanced Vanilla Enchanting](#enhanced-vanilla-enchanting)
   + [Altar of the Sea](#altar-of-the-sea)
   + [Anvil Splitting](#anvil-splitting)
   + [Anvil Combining](#anvil-combining)
-
 - [Eidolon](#eidolon)
-
   + [Soul Enchanter](#soul-enchanter)
   + [Soul Shards](#soul-shards)
-
 - [Botania](#botania)
-
   + [Mana Enchanter](#mana-enchanter)
-
 - [PneumaticCraft](#pneumaticcraft)
-
   + [Pressure Chamber Enchanting](#pressure-chamber-enchanting)
   + [Pressure Chamber Disenchanting](#pressure-chamber-disenchanting)
-
 - [Pedestals](#pedestals)
-
   + [EXP Anvil](#exp-anvil)
   + [EXP Enchanter](#exp-enchanter)
-
   * [Obtaining XP](#obtaining-xp)
     + [EXP Grindstone](#exp-grindstone)
     + [Fluid to XP Conversion](#fluid-to-xp-conversion)
     + [EXP Magnet](#exp-magnet)
-
 - [Ars Nouveau](#ars-nouveau)
-
   + [Enchanting Apparatus](#enchanting-apparatus)
-
 - [Industrial Foregoing](#industrial-foregoing)
-
   + [Enchantment Factory](#enchantment-factory)
   + [Enchantment Applicator](#enchantment-applicator)
   + [Enchantment Extractor](#enchantment-extractor)
-
 - [Astral Sorcery](#astral-sorcery)
-
   + [Starlight Enchanting Table](#starlight-enchanting-table)
   + [Resplendent Prism](#resplendent-prism)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover it directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
+
+Let's go over them.
 
 ## Apotheosis
 
