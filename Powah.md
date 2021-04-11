@@ -4,6 +4,18 @@ We implemented the changes in this Pull Request: https://github.com/NillerMedDil
 
 ***
 
+##### Table of Contents
+  * [Thermo Generators](#thermo-generators)
+    + [Water Cooled](#water-cooled)
+    + [Liquid Starlight Cooled](#liquid-starlight-cooled)
+    + [I-C Honey Cooled](#i-c-honey-cooled)
+  * [Solar Panels](#solar-panels)
+  * [Magmators and Furnators](#magmators-and-furnators)
+  * [Reactors](#reactors)
+    + [Water Cooled](#water-cooled-1)
+    + [I-C Honey Cooled](#i-c-honey-cooled-1)
+    + [Ether Gas Cooled](#ether-gas-cooled)
+
 # Developer Notes
 
 The Starter tier of every machine has been removed.
