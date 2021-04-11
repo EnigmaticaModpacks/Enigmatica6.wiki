@@ -5,7 +5,7 @@
 - [Entropinnyum](#entropinnyum)
     + [View from above:](#view-from-above-)
 - [Dandelifeon](#dandelifeon)
-
+***
 Let's talk about mana, shall we? 
 
 Botania doesn't like to show you numbers and such, which is both a blessing and a curse. Much like Vanilla Redstone mechanics, it leaves it up to the player to figure it out, only laying out the basic rules. Some of us have an easier time with said rules than others. Ask me to build a CPU with Redstone and I'll just walk away, even though it's _entirely possible_.
