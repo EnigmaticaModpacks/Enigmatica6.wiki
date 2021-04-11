@@ -16,7 +16,7 @@
     + [Cocoon of Caprice](#cocoon-of-caprice)
 - [Ars Nouveau](#ars-nouveau)
     + [Mob Transmutation](#mob-transmutation)
-
+***
 Mob Spawning in Vanilla is relegated to a few basic techniques, mostly dealing with dark rooms and fancy tricks to limit where things can spawn.
 
 Modded, however, often takes a much more... direct approach. So let's cover some of our options in this pack. 
