@@ -29,7 +29,7 @@
 - [Astral Sorcery](#astral-sorcery)
   + [Starlight Enchanting Table](#starlight-enchanting-table)
   + [Resplendent Prism](#resplendent-prism)
-
+***
 
 Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover it directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
 
