@@ -1,3 +1,17 @@
+##### Table of Contents
+- [Canopy Diminisher](#canopy-diminisher)
+  * [What we need](#what-we-need)
+    + [Small Tree Cutter](#small-tree-cutter)
+    + [Pedestals with Tree Chopper Upgrades](#pedestals-with-tree-chopper-upgrades)
+    + [PneumaticCraft Harvest Drones](#pneumaticcraft-harvest-drones)
+    + [Ars Nouveau Fell Turrets](#ars-nouveau-fell-turrets)
+- [Swamp Homi](#swamp-homi)
+  * [The Setup](#the-setup)
+    + [What we need:](#what-we-need-)
+- [Offshoot Observer](#offshoot-observer)
+  * [The Setup](#the-setup-1)
+    + [What we need:](#what-we-need--1)
+
 Doing much of anything with Nature's Aura requires consuming, well, Aura. Unlike coal for a furnace, Aura is simply everywhere and can be depleted with too much use.
 
 Generating Aura, therefore, is essential. But some find the task a little daunting. Where to start?
