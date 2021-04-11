@@ -1,5 +1,6 @@
 This page is in progress and will discuss the various methods for automated ore retrieval
 
+#### Resourceful Bees: BEES
 #### Botania: Orechid
 #### Astral Sorcery: Mineralis Ritual
 #### Nature's Aura: Powder of the Bountiful Core
