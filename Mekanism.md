@@ -8,6 +8,7 @@
       - [Optimized for Power Production](#optimized-for-power-production)
       - [Optimized for Steam Recycling](#optimized-for-steam-recycling)
   * [Wind and Solar](#wind-and-solar)
+***
 
 We've modified Mekanism's Energy generation quite a bit to make it's advantage over other mods smaller.
 
