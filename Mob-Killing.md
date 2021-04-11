@@ -25,7 +25,7 @@
 - [Mekanism](#mekanism)
     + [Lasers and Laser Amplifiers](#lasers-and-laser-amplifiers)
 - [A Note on Player vs Non-Player Kills](#a-note-on-player-vs-non-player-kills)
-
+***
 Stick 'em with the pointy end, or so they say. But why does it have to be _me_ doing the sticking? 
 
 Well, it doesn't!
