@@ -1,10 +1,5 @@
-We've nerfed Powah's passive enery generation while buffing Reactor energy generation quite a bit make them more appealing.
-
-We implemented the changes in this Pull Request: https://github.com/NillerMedDild/Enigmatica6/pull/1248
-
-***
-
 ##### Table of Contents
+- [Developer Notes](#developer-notes)
   * [Thermo Generators](#thermo-generators)
     + [Water Cooled](#water-cooled)
     + [Liquid Starlight Cooled](#liquid-starlight-cooled)
@@ -15,6 +10,14 @@ We implemented the changes in this Pull Request: https://github.com/NillerMedDil
     + [Water Cooled](#water-cooled-1)
     + [I-C Honey Cooled](#i-c-honey-cooled-1)
     + [Ether Gas Cooled](#ether-gas-cooled)
+***
+
+We've nerfed Powah's passive enery generation while buffing Reactor energy generation quite a bit make them more appealing.
+
+We implemented the changes in this Pull Request: https://github.com/NillerMedDild/Enigmatica6/pull/1248
+
+***
+
 
 # Developer Notes
 
