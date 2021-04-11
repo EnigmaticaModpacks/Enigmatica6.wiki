@@ -1,3 +1,11 @@
+##### Table of Contents
+- [The Setup:](#the-setup-)
+    + [Modular Router A](#modular-router-a)
+    + [Modular Router B](#modular-router-b)
+    + [Modular Router C](#modular-router-c)
+    + [Modular Router D](#modular-router-d)
+***
+
 Creating Flux Dust has gone through several iterations during the life of the Flux Networks mods. In it's current iteration, we are presented with a rather informative graphic depicting the in-world process:
 
 ![2021-04-05_20 29 11](https://user-images.githubusercontent.com/9543430/113642393-b8158b80-964d-11eb-80eb-597ac0a5a7e7.png)
