@@ -24,8 +24,8 @@
   + [Enchanting Apparatus](#enchanting-apparatus)
 - [Industrial Foregoing](#industrial-foregoing)
   + [Enchantment Factory](#enchantment-factory)
-  + [Enchantment Applicator](#enchantment-applicator)
   + [Enchantment Extractor](#enchantment-extractor)
+  + [Enchantment Applicator](#enchantment-applicator)  
 - [Astral Sorcery](#astral-sorcery)
   + [Starlight Enchanting Table](#starlight-enchanting-table)
   + [Resplendent Prism](#resplendent-prism)
@@ -193,21 +193,19 @@ This means that armor could be enchanted to cast Launch, for instance, to toss m
 
 The recipes used to make this enchant are shown in the Worn Notebook. Be prepared to supply a substantial amount of mana for the highest tier. 
 
-WIP
-
 ## Industrial Foregoing
 
 #### Enchantment Factory
 
-WIP
-
-#### Enchantment Applicator
-
-WIP
+The Enchantment Factory is an automated Enchanting Table. Provide it with Power, Essence, and something to enchant like a book or a tool, and it'll randomly enchant it for you. There's no control over the enchantment power; it's always at level 30.
 
 #### Enchantment Extractor
 
-WIP
+The Enchantment Extractor does pretty much what you'd expect: Remove enchants. You get to keep them, of course. Just supply it with power and an enchanted item and a regular book and it'll randomly pull one enchantment off at a time, transferring it to the book. 
+
+#### Enchantment Applicator
+
+The Applicator functions like an automatic anvil for applying enchants. An item and an enchanted book are required, in addition to Power and Essence. Any compatible enchants from the book are transferred to the item, while the book and the rest of the enchants are lost.
 
 ## Astral Sorcery
 
