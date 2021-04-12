@@ -136,7 +136,7 @@ By placing a Vacuum Pump between a Compressor and a Pressure Chamber, we can ext
 
 ![2021-04-10_22 13 55](https://user-images.githubusercontent.com/9543430/114289994-1fff1400-9a4a-11eb-8b2d-ef6df49b6d0d.png)
 
-The EXP Anvil is a handy device that works like an automated Vanilla Anvil and can be used both to combine enchants and repair tools. For repairing tools, only EXP Anvil itself and XP is required. Items placed in the barrel below the Pedestal are automatically drawn into it and repaired. 
+The EXP Anvil is a handy device that works like an automated Vanilla Anvil and can be used both to combine enchants and repair tools. For repairing tools, only the EXP Anvil itself and XP is required. Items placed in the barrel below the Pedestal are automatically drawn into it and repaired. 
 
 For Combining, however, the four extra blue pedestals are needed. By placing enchanted books on these pedestals and then placing an item in the Barrel, the enchanted books will be applied to the item as it is drawn up through the central Pedestal. Any same level enchants will be combined up to the next level in the process.
 
