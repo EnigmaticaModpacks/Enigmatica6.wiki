@@ -195,6 +195,8 @@ The recipes used to make this enchant are shown in the Worn Notebook. Be prepare
 
 ## Industrial Foregoing
 
+![2021-04-11_23 50 25](https://user-images.githubusercontent.com/9543430/114338293-c9b0d480-9b20-11eb-9000-df05b9b5b07b.png)
+
 #### Enchantment Factory
 
 The Enchantment Factory is an automated Enchanting Table. Provide it with Power, Essence, and something to enchant like a book or a tool, and it'll randomly enchant it for you. There's no control over the enchantment power; it's always at level 30.
