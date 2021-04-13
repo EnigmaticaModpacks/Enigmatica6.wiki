@@ -57,6 +57,8 @@ Unlike previous options, controlling the area effected by the dust is quite simp
 
 ![2021-04-13_12 44 04](https://user-images.githubusercontent.com/9543430/114589775-fdd9e180-9c55-11eb-82ac-33e9179cad19.png)
 
+This effect powder also works in the Nether by converting Netherrack. 
+
 
 #### Industrial Foregoing: Laser Drill
 #### Occultism: Dimensional Mineshaft
