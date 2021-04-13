@@ -8,9 +8,9 @@
     + [Occultism: Dimensional Mineshaft](#occultism-dimensional-mineshaft)
     + [Immersive Engineering: Excavator](#immersive-engineering-excavator)
 - [Quarrying and Automated Mining](#quarrying-and-automated-mining)
-    + [PneumaticCraft: Drone Quarry (limited)](#pneumaticcraft-drone-quarry)
-    + [Mekanism: Digital Miner (limited)](#mekanism-digital-miner)
-    + [RFTools: Builder (limited)](#rftools-builder)
+    + [PneumaticCraft: Drone Quarry](#pneumaticcraft-drone-quarry)
+    + [Mekanism: Digital Miner](#mekanism-digital-miner)
+    + [RFTools: Builder](#rftools-builder)
 ***
 
 ## Ore Generation
