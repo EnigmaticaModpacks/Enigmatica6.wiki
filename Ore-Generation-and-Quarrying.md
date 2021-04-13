@@ -59,8 +59,16 @@ Unlike previous options, controlling the area effected by the dust is quite simp
 
 This effect powder also works in the Nether by converting Netherrack. 
 
-
 #### Industrial Foregoing: Laser Drill
+
+![2021-04-13_17 40 43](https://user-images.githubusercontent.com/9543430/114624914-74d7a000-9c7f-11eb-9370-dabfdf7bcc5a.png)
+
+The Laser Drill is ostensibly drilling for ore under bedrock. Thematically, at least. In reality it's simply creating random ores periodically at the cost of FE. The ores are stored in the central Ore Laser Base and each Laser Drill connected to the base increases the rate at which ores are obtained. 
+
+Unlike prior versions of this setup, more than four lasers can be used. A lot more than four. The Base simply needs to be anywhere in a 3x3x3 cube in front of the Drills. The drills do not need line of sight and may be placed in any orientation. Considering all this, so long as you can find a way to power each individual Laser Drill, they can be packed in quite tight.
+
+![2021-04-13_18 01 44](https://user-images.githubusercontent.com/9543430/114626977-7bb3e200-9c82-11eb-8c66-f550b0a0814a.png)
+
 #### Occultism: Dimensional Mineshaft
 #### Immersive Engineering: Excavator
 
