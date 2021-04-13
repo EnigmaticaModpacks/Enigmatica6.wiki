@@ -27,8 +27,9 @@
   + [Enchantment Extractor](#enchantment-extractor)
   + [Enchantment Applicator](#enchantment-applicator)  
 - [Astral Sorcery](#astral-sorcery)
-  + [Starlight Enchanting Table](#starlight-enchanting-table)
+  + [Stellar Refraction Table](#stellar-refraction-table)
   + [Resplendent Prism](#resplendent-prism)
+  + [Attunement Perks](#attunement-perks)
 ***
 
 Vanilla Enchanting is a [well documented](https://minecraft.fandom.com/wiki/Enchanting) subject at this point, so we won't cover it directly. However, several mods in the pack do offer enhanced or alternate means of enchanting which are worth pointing out.
@@ -211,8 +212,30 @@ The Applicator functions like an automatic anvil for applying enchants. An item 
 
 ## Astral Sorcery
 
-#### Starlight Enchanting Table
+#### Stellar Refraction Table
 
-WIP 
+![2021-04-12_21 48 03](https://user-images.githubusercontent.com/9543430/114484787-d55fd200-9bd8-11eb-9cd1-27581137356c.png)
+
+The constellations of Astral Sorcery hold a great deal of power, some of which can be accessed through the Stellar Refraction Table. By placing an Infused Glass into the Table and some Parchment we can begin to sketch out the constellations in order to etch the glass. 
+
+![2021-04-12_21 52 55](https://user-images.githubusercontent.com/9543430/114485187-7d759b00-9bd9-11eb-9ad9-b83463d8880f.png)
+
+Only the constellations currently in the sky will be available for etching. Once three of them have been drawn onto the parchment, the Infused Glass will be etched. 
+
+Take care with your Etched Glass. They have limited use, though they too can be enchanted with Mending and Unbreaking to prolong their life. 
+
+With an Etched Glass installed in the table, any enchantable item may be inserted, from books to armor, weapons and more. Each constellation will impart specific enchants, but they may also impart special non-enchant bonuses that are unique to Astral Sorcery, such as faster mining speed or greater critical damage. 
+
+Once an item is enchanted in this way, it may never be re-enchanted through this system. Even though the traditional enchants may be removed, there's no way to reset the bonus stats imparted in the process. So take caution and experiment on disposable gear.
+
+For a rough idea what each constellation has to offer, refer to the constellation section of your Astral Tome. 
+
+This system is not limited to enchants either, but can also be used to make some potent potions as well.
 
 #### Resplendent Prism
+
+While not directly related to enchanting, it's worth noting that the Resplendent Prism can greatly improve the enchants on your gear. When crafted, random enchants and bonuses are chosen for the trinket. It could give +1 Sharpness, +2 Looting, or can even effect all enchants with a rare + to All. The bonuses can be re-rolled infinitely but will be random every time. 
+
+#### Attunement Perks
+
+Similarly to the Resplendent Prism, Attunement Perks don't directly impact Enchanting, but they can increase the potency of the Resplendent Prism itself. A few perks in the middle of the tree directly increase the power, while many other perks sprinkled throughout the tree increase the power of all other perks, allowing one to stack a large bonus if desired. 
