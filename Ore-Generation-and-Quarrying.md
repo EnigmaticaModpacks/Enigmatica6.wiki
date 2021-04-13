@@ -6,7 +6,7 @@
     + [Nature's Aura: Powder of the Bountiful Core](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#nature-s-aura-powder-of-the-bountiful-core)
     + [Industrial Foregoing: Laser Drill](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#industrial-foregoing-laser-drill)
     + [Occultism: Dimensional Mineshaft](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#occultism-dimensional-mineshaft)
-    + [Immersive Engineering: Excavator](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#occultism-dimensional-mineshaft)
+    + [Immersive Engineering: Excavator](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#immersive-engineering-excavator)
 - [Quarrying and Automated Mining](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#quarrying-and-automated-mining)
     + [PneumaticCraft: Drone Quarry (limited)](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#pneumaticcraft--drone-quarry--limited-)
     + [Mekanism: Digital Miner (limited)](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#mekanism--digital-miner--limited-)
