@@ -1,16 +1,16 @@
 ##### Table of Contents
-- [Ore Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#ore-generation)
-    + [Resourceful Bees: BEES](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#resourceful-bees-bees)
-    + [Botania: Orechid](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#botania-orechid)
-    + [Astral Sorcery: Mineralis Ritual](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#astral-sorcery-mineralis-ritual)
-    + [Nature's Aura: Powder of the Bountiful Core](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#nature-s-aura-powder-of-the-bountiful-core)
-    + [Industrial Foregoing: Laser Drill](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#industrial-foregoing-laser-drill)
-    + [Occultism: Dimensional Mineshaft](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#occultism-dimensional-mineshaft)
-    + [Immersive Engineering: Excavator](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#immersive-engineering-excavator)
-- [Quarrying and Automated Mining](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#quarrying-and-automated-mining)
-    + [PneumaticCraft: Drone Quarry (limited)](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#pneumaticcraft-drone-quarry)
-    + [Mekanism: Digital Miner (limited)](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#mekanism-digital-miner)
-    + [RFTools: Builder (limited)](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation-and-Quarrying#rftools-builder)
+- [Ore Generation](#ore-generation)
+    + [Resourceful Bees: BEES](#resourceful-bees-bees)
+    + [Botania: Orechid](#botania-orechid)
+    + [Astral Sorcery: Mineralis Ritual](#astral-sorcery-mineralis-ritual)
+    + [Nature's Aura: Powder of the Bountiful Core](#nature-s-aura-powder-of-the-bountiful-core)
+    + [Industrial Foregoing: Laser Drill](#industrial-foregoing-laser-drill)
+    + [Occultism: Dimensional Mineshaft](#occultism-dimensional-mineshaft)
+    + [Immersive Engineering: Excavator](#immersive-engineering-excavator)
+- [Quarrying and Automated Mining](#quarrying-and-automated-mining)
+    + [PneumaticCraft: Drone Quarry (limited)](#pneumaticcraft-drone-quarry)
+    + [Mekanism: Digital Miner (limited)](#mekanism-digital-miner)
+    + [RFTools: Builder (limited)](#rftools-builder)
 ***
 
 ## Ore Generation
