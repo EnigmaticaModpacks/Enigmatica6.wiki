@@ -59,10 +59,11 @@ Unlike previous options, controlling the area effected by the dust is quite simp
 
 #### Industrial Foregoing: Laser Drill
 #### Occultism: Dimensional Mineshaft
+#### Immersive Engineering: Excavator
 
 ## Quarrying and Automated Mining
 
-#### PneumaticCraft: Drone Quarry (limited)
-#### Mekanism: Digital Miner (limited)
-#### RFTools: Builder (limited)
+#### PneumaticCraft: Drone Quarry
+#### Mekanism: Digital Miner
+#### RFTools: Builder
 
