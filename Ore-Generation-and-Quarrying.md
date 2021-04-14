@@ -12,6 +12,11 @@
     + [Mekanism: Digital Miner](#mekanism-digital-miner)
     + [RFTools: Builder](#rftools-builder)
     + [Pedestals: Quarry Upgrade](#pedestals-quarry-upgrade)
+    + [Nature's Aura: Aura Field Creator](#nature-s-aura-aura-field-creator)
+    + [Botania: Mana Lens: Weight](#botania-mana-lens-weight)
+    + [Ars Nouveau: Spell Turrets](#ars-nouveau-spell-turrets)
+    + [Blood Magic: Ritual of the Crusher and Ritual of Magnetism](#blood-magic-ritual-of-the-crusher-and-ritual-of-magnetism)
+
 ***
 
 ## Ore Generation
