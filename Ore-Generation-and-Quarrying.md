@@ -70,11 +70,36 @@ Unlike prior versions of this setup, more than four lasers can be used. A lot mo
 ![2021-04-13_18 01 44](https://user-images.githubusercontent.com/9543430/114626977-7bb3e200-9c82-11eb-8c66-f550b0a0814a.png)
 
 #### Occultism: Dimensional Mineshaft
+
+![2021-04-13_20 21 45](https://user-images.githubusercontent.com/9543430/114636827-f3d7d300-9c95-11eb-8f6a-d7765859a0ad.png)
+
+Occultism takes the approach of "Make this someone else's problem" by convincing friendly demons from the Otherworld to mine ores for you. For this, a Dimensional Mineshaft and an Ore Miner Djinni are required. 
+
+The Mineshaft itself is simply a container to hold the Djinn's lamp and the ores it provides to you. The ore can be extracted from the bottom and the lamp can be extracted from the top. Since the lamp will slowly degrade with use, extracting it on occasion to repair it would be an excellent idea, as well as enchanting it with Unbreaking.
+
 #### Immersive Engineering: Excavator
+
+![2021-04-13_20 57 09](https://user-images.githubusercontent.com/9543430/114639025-e3762700-9c9a-11eb-932c-da669126fd18.png)
+
+The Excavator is a large multiblock that extracts ores from mineral deposits that generate with the world. These are not visible and cannot be interacted with except via the Excavator. To locate a Mineral Deposit, you'll need some tools. 
+
+![2021-04-13_20 59 42](https://user-images.githubusercontent.com/9543430/114639214-3ea81980-9c9b-11eb-9db1-7291b6c22956.png)
+
+Begin with some Mineral Survey Tools. To use them, hold them in your main hand and Right-Click + Hold on most stone blocks. The tools will be drawn back like a bow and finally release on their own. When they release, a message should display above your toolbar telling you roughly what's in the area and point you towards the center of the node. 
+
+![2021-04-13_20 58 11](https://user-images.githubusercontent.com/9543430/114639100-0b658a80-9c9b-11eb-9dc5-60c0741daf3d.png)
+
+The Survey Tools are good for getting in the rough area of a Mineral Node, but to narrow in on the center some Core Samples will be needed. For that, place down a Core Sample Drill, supply power, and Right-Click the machine. It'll play a short drilling animation before the machine can be Right-Clicked again to pull out the Core Sample. When a core sample comes up with nearly 100% Saturation, this is where you'll want to set up the Excavator. The Saturation level effectively indicates how likely the Excavator is to pull up minerals per operation, so seeking out a high saturation level is worth it for faster operation. 
+
+Once the Mineral Node has been depleted, no more blocks will be extracted. The Excavator, however, will keep running and consuming FE at a pretty steep rate. 
+
+Note: The Excavator, like many Immersive Engineering machines, will dump it's output into the world if there's not a valid inventory at the output hole. Be sure to bring a big inventory or some way of wirelessly sending things back to base. 
 
 ## Quarrying and Automated Mining
 
 #### PneumaticCraft: Drone Quarry
 #### Mekanism: Digital Miner
 #### RFTools: Builder
+#### Pedestals: Quarry Upgrade
 
+####
