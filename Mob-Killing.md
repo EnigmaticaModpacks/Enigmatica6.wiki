@@ -134,7 +134,7 @@ Of course, things don't stop there. By building up a Discidia Ritual we can crea
 
 ## Mekanism
 
-Makanism? Killing things? Isn't it just factories and processing? Not quite.
+Mekanism? Killing things? Isn't it just factories and processing? Not quite.
 
 #### Lasers and Laser Amplifiers
 
