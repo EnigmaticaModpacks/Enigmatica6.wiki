@@ -11,8 +11,6 @@
 
 ***
 
-## Quarrying and Automated Mining
-
 #### PneumaticCraft: Drone Quarry
 
 Programmable Drones can do most anything. Given a tool and some time, they can dig an enormous hole. Of course, they also prove a bit of finesse in that they can be programmed to do exactly what the task requires. For instance, digging up only ores while replacing Stone for the various ore generation methods that create in world. 
