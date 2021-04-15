@@ -7,7 +7,6 @@
     - [Thermal Expansion](https://github.com/NillerMedDild/Enigmatica6/wiki/Thermal-Expansion)
 - [How To](https://github.com/NillerMedDild/Enigmatica6/wiki/How-To)
     - [Cobbleworks](https://github.com/NillerMedDild/Enigmatica6/wiki/Cobbleworks)
-    - [Farm XP](https://github.com/NillerMedDild/Enigmatica6/wiki/Farm-XP)
     - [Botania: Basic Mana Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Botania:-Mana-Generation)
     - [Botania: Automating the Runic Altar](https://github.com/NillerMedDild/Enigmatica6/wiki/Botania:-Automating-the-Runic-Altar)
     - [Flux Networks: Automating Flux Dust](https://github.com/NillerMedDild/Enigmatica6/wiki/Flux-Networks:-Automating-Flux-Dust)
