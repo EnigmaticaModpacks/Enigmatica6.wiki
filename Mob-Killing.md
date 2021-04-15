@@ -11,6 +11,8 @@
     + [Turrets](#turrets)
     + [Collection Drones](#collection-drones)
     + [Smart Drones](#smart-drones)
+- [RFTools](#rftools)
+    + [Shield Projector](#shield-projector)
 - [Ars Nouveau](#ars-nouveau)
     + [Spell Turrets](#spell-turrets)
     + [Example Spell](#example-spell)
@@ -83,6 +85,18 @@ To go along with both of these, there are Collection Drones which will scan a la
 #### Smart Drones
 
 Smart Drones are the next evolution of automated killing in PneumaticCraft. These must be programmed in a Programmer but are far more flexible than their basic cousins. For instance one could be programmed to pick up a highly enchanted sword and kill mobs in an area until the sword is in need of repair. At this point it could drop of the sword for repair at a Pedestals XP Anvil, pick it up once more and continue the slaughter. Another one could be programmed to collect items and XP orbs, dropping those off into your storage system. 
+
+## RFTools
+
+#### Shield Projector
+
+This powerful block can project a force field into an area that can be configured to act differently for different mobs. For instance, it can be set to allow players to pass, block passive animals, and kill hostile mobs. The field itself can also be configure to different colors and textures, as well as mimic most blocks. 
+
+While complex shapes will require placing Shield Templates to fill in the area of the shield, a Shape Card may also be used to quickly set up any of it's default shapes without the need of Shield Templates. If Shield Templates are used they must connect back to the Projector, whereas the shield projected by a shape card can be offset by quite a ways. 
+
+Once it has been configured and powered, whack it with a Smart Wrench to set it's configuration. 
+
+The damage from this does count as player damage, so all drops will be available. It can even burn excess Dimensional Shards to enable Looting. 
 
 ## Ars Nouveau
 
