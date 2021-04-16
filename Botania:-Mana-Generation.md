@@ -137,7 +137,7 @@ How far can you take it?
 
 ![2021-04-03_17 09 23](https://user-images.githubusercontent.com/9543430/113491529-6929f380-949f-11eb-8f98-7ba4f64bad5d.png)
 
-Another classic mana generator, the Gourmaryllis eats food and converts it to mana. Briefly, we want to feed it high value food and we want to alternate between two or more food items. Lastly, we _must_ wait until it has finished the first piece of food before dropping a second. If it's still processing the first, the second one will simply be destroyed. 
+Another classic mana generator, the Gourmaryllis eats food and converts it to mana. Briefly, we want to feed it high value food and we want to alternate between two or more food items. It generates more Mana with greater diversity, remembering the last seven foods it was fed, so cycling through eight high quality foods would be optimal. Lastly, we _must_ wait until it has finished the first piece of food before dropping a second. If it's still processing the first, the second one will simply be destroyed. 
 
 Once again, we're going to lean on some extra mods to simplify this. Like all of the Botania flowers, it can be automated with only Botania and Vanilla mechanics, but it's OK to take shortcuts now and then. 
 
