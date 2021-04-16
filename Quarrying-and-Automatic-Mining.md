@@ -41,7 +41,7 @@ The Weight Mana Lens causes any blocks to be struck by the Mana Burst to fall as
 
 #### Ars Nouveau: Spell Turrets
 
-What can't these things do? Really, they're an incredibly versatile block. In this case, a `Projectile > Extract > Item Pickup` spell on a Turret next to a chest would be a fantastic way to gather materials that have been generated. Every block it breaks would be automatically pushed into the chest. 
+What can't these things do? Really, they're an incredibly versatile block. In this case, a `Projectile > Break > Extract > Item Pickup` spell on a Turret next to a chest would be a fantastic way to gather materials that have been generated. Every block it breaks would be automatically pushed into the chest. 
 
 #### Blood Magic: Ritual of the Crusher and Ritual of Magnetism
 
