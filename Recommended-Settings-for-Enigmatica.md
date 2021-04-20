@@ -4,7 +4,7 @@ Below are the best practices for setting up an Enigmatica modpack instance.
 
 * [TL;DR](#TLDR)
 * [RAM](#RAM)
-  * [Setting RAM allocation with CurseForge](##setting-ram-allocation-with-the-curseforge-app)
+  * [Setting RAM allocation with CurseForge](#setting-ram-allocation-with-the-curseforge-app)
   * [Recommended amount](#Recommended-allocation-amount)
 * [Java](#Java)
   * [Downloading latest Java](#Downloading-latest-Java)
