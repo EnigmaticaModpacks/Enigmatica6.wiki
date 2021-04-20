@@ -4,11 +4,11 @@ Below are the best practices for setting up an Enigmatica modpack instance.
 
 * [TL;DR](#TLDR)
 * [RAM](#RAM)
-  * [Setting RAM allocation with Twitch](#Setting-RAM-allocation-with-Twitch)
+  * [Setting RAM allocation with CurseForge](#Setting-RAM-allocation-with-CurseForge)
   * [Recommended amount](#Recommended-allocation-amount)
 * [Java](#Java)
   * [Downloading latest Java](#Downloading-latest-Java)
-  * [Forcing Twitch to use most recent Java 8](#set-twitch-to-use-most-recent-java-8)
+  * [Forcing CurseForge to use most recent Java 8](#set-CurseForge-to-use-most-recent-java-8)
 * [Recommended Java Arguments](#Java-Arguments)
 
 ***
