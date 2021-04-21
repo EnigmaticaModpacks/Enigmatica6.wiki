@@ -1,7 +1,7 @@
 ![Enigmatica 6 Logo](https://user-images.githubusercontent.com/21295394/106332973-0c843f80-6288-11eb-8711-a4d9cd12866f.png)
 - [Home](https://github.com/NillerMedDild/Enigmatica6/wiki)
 - [Recommended RAM & Java Settings](https://github.com/NillerMedDild/Enigmatica6/wiki/Recommended-Settings-for-Enigmatica)
-- [Server](https://github.com/NillerMedDild/Enigmatica6/wiki/Server)
+- Server
     - [Installing A Server](https://github.com/NillerMedDild/Enigmatica6/wiki/Installing-A-Server)
     - [Automatic Server Updates](https://github.com/NillerMedDild/Enigmatica6/wiki/Automatic-Server-Updates)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
