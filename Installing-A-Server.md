@@ -14,6 +14,16 @@
 5. When the server has started fully, close the window.
     - _This works around a known issue where you cannot type in the console the first time you start the server._
 
+## Server.properties
+
+We recommend the following settings in the `server.properties` file:
+
+```properties
+allow-flight=true
+max-tick-time=300000
+level-type=terraforged
+```
+
 # Updating
 
 ## If you are hosting the pack yourself
