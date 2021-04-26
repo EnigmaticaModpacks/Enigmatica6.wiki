@@ -1,3 +1,12 @@
+##### Table of contents
+- [Installation](#installation)
+  * [Server.properties](#serverproperties)
+- [Updating](#updating)
+  * [If you are hosting the pack yourself](#if-you-are-hosting-the-pack-yourself)
+  * [If you're using a server host](#if-you-re-using-a-server-host)
+
+***
+
 **This guide was written for version 0.4.9 and up.**
 
 **Server files from version 0.4.8 and below contain a `server-guide.txt` that explains how to install and update.**
