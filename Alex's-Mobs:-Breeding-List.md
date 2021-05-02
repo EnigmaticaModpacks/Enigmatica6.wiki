@@ -49,4 +49,4 @@
 | Warped Mosco               | No        |                            |
 | Warped   Toad              | Yes       | Mosquito Larvae            |
 
-* Items with the 'insect_items' tag.
+`* Items with the 'insect_items' tag.`
