@@ -138,7 +138,7 @@ And adding a few more Air Grates brings the heat down even more to 41C:
 ![2021-04-01_07 49 21](https://user-images.githubusercontent.com/9543430/113290027-0aa61f00-92bf-11eb-9dac-3affc5fc3e72.png)
 
 ### Disclaimer: 
-The keen eyed-among you may have noticed the use of Creative Compressors by now. Rest assured, the same tests have been done with directly powering the Air Grate with the Compressor it is cooling and it is still very much worth it in terms of efficiency. The gains from cooling far outweigh the trivial air loss from running the Air Grates. In fact, as of this writing the Air Grates cost nothing to run. This is likely to change, but I would assume they'd be in line with their normal usage costs, which is 2 mL/t per entity pushed. 
+The keen eyed-among you may have noticed the use of Creative Compressors by now. Rest assured, the same tests have been done with directly powering the Air Grate with the Compressor it is cooling and it is still very much worth it in terms of efficiency. The gains from cooling far outweigh the trivial air loss from running the Air Grates, which require 5mL/t plus 3mL/t for every three grates (rounded down) that they're cooling.
 
 Active Cooling is also possible with Vortex Tubes, but they are far less efficient than a simple Air Grate and Heat Sink Combo. 
 
