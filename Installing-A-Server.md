@@ -7,10 +7,6 @@
 
 ***
 
-**This guide was written for version 0.4.9 and up.**
-
-**Server files from version 0.4.8 and below contain a `server-guide.txt` that explains how to install and update.**
-
 # Installation
 
 
