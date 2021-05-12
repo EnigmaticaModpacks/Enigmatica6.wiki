@@ -4,7 +4,7 @@
 - Server
     - [Installing A Server](https://github.com/NillerMedDild/Enigmatica6/wiki/Installing-A-Server)
     - [Automatic Server Updates](https://github.com/NillerMedDild/Enigmatica6/wiki/Automatic-Server-Updates)
-    - [Commands](https://github.com/NillerMedDild/Enigmatica6/wiki/Convenience-Commands)
+    - [Commands](https://github.com/NillerMedDild/Enigmatica6/wiki/Commands)
     - [Claims & Chunkloading](https://github.com/NillerMedDild/Enigmatica6/wiki/Claims-&-Chunkloading)
     - [Ranks](https://github.com/NillerMedDild/Enigmatica6/wiki/Ranks)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
