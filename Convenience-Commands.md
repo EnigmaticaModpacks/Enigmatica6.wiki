@@ -1,5 +1,3 @@
-# Commands
-
 Convenience commands such as `/home`, `/back` and `/warp` are in the pack, but disabled by default.
 
 ## Steps to enable commands
