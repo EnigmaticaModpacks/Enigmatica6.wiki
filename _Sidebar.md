@@ -4,6 +4,7 @@
 - Server
     - [Installing A Server](https://github.com/NillerMedDild/Enigmatica6/wiki/Installing-A-Server)
     - [Automatic Server Updates](https://github.com/NillerMedDild/Enigmatica6/wiki/Automatic-Server-Updates)
+    - [Commands, Chunk Claiming/Loading & Ranks](https://github.com/NillerMedDild/Enigmatica6/wiki/Commands,-Chunk-Claiming-Loading-&-Ranks)
 - [Energy Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Energy-Generation)
     - [Immersive Engineering](https://github.com/NillerMedDild/Enigmatica6/wiki/Immersive-Engineering)
     - [Mekanism](https://github.com/NillerMedDild/Enigmatica6/wiki/Mekanism)
