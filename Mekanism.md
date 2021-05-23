@@ -4,7 +4,6 @@
   * [Fission/Fusion](#fission-fusion)
     + [Fission](#fission)
     + [Turbine Details](#turbine-details)
-      - [(Credits: Telemenar)](#-credits--telemenar-)
       - [Optimized for Power Production](#optimized-for-power-production)
       - [Optimized for Steam Recycling](#optimized-for-steam-recycling)
   * [Wind and Solar](#wind-and-solar)
