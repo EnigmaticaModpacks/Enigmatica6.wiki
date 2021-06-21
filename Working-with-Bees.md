@@ -1,3 +1,10 @@
+##### Table of Contents
+- [Natural Bees](#natural-bees)
+- [Bee Breeding and Mutation](#bee-breeding-and-mutation)
+- [Other Sources](#other-sources)
+
+***
+
 # Natural Bees
 
 Natural Bees spawn in-world in specific biomes. Bee Nests will also spawn in these biomes, and Natural Bees should appear on Journeymap or the FTBChunks minimap for easier hunting. Bee spawning is the same as other passive mob spawning - they will spawn randomly like cows and sheep if there is “room” in a chunk - but they can also spawn in hives when a new chunk is generated.
