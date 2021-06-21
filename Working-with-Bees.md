@@ -4,6 +4,7 @@
 - [Other Sources](#other-sources)
 
 ***
+Credits to TemperedFool
 
 # Natural Bees
 
