@@ -11,13 +11,13 @@ Natural Bees spawn in-world in specific biomes. Bee Nests will also spawn in the
 
 The following graphic shows the bees that naturally spawn in-world, where they spawn, and a key for the breeding/creation of other bees.
 
-![Bees1](https://user-images.githubusercontent.com/13169307/123658800-0b881780-d800-11eb-98eb-8757f0859087.png)
+![Bee Spawning](https://user-images.githubusercontent.com/13169307/123658800-0b881780-d800-11eb-98eb-8757f0859087.png)
 
 # Bee Breeding and Mutation
 
 Bees that produce certain materials such as Gravel and Clay as well as various metal ores can be bred via normal crossbreeding. By Right-Clicking the bee with the required material they will breed with each other and produce a child. The exact items for breeding can be seen in the Beepedia or JEI. The graphics below show the results of various crossbreeds, and most bees can be bred with themselves to produce more of the same type.
 
-![image](https://user-images.githubusercontent.com/9543430/122689697-aa09ec80-d1f2-11eb-8c0d-bafbb5d9cdce.png)
+![Bee Breeding](https://user-images.githubusercontent.com/13169307/123660166-6a9a5c00-d801-11eb-830a-b6ffc8b69e8b.png)
 
 Gem bees are also created via standard breeding, while both Nether and Alloy bees require mutations. A Resourceful Bee mutates entities or objects much like a Vanilla bee can pollinate plants - after it has collected pollen from its flower of choice any applicable blocks or entities it flies over may be mutated.
 
@@ -27,5 +27,5 @@ Nether Bees are created by having one bee mutate another; Alloy Bees are created
 
 # Other Sources
 
-Other bees that are mod-specific are generally produced by using the mod in question - there are currently bees for Botania, Nature’s Aura, Astral Sorcery, Blood Magic, and Tinker’s Construct. The best way to determine how these bees are made is via JEI. Check out recipes for either the spawn egg for the bee, or for Resourceful Bees Glass Jars - different bees are created with both of these methods. 
+Other bees that are mod-specific are generally produced by using the mod in question - there are currently bees for Botania, Nature’s Aura, Astral Sorcery, Blood Magic, and Tinker’s Construct. The best way to determine how these bees are made is via JEI. Check out recipes for either the spawn egg for the bee, or for Resourceful Bees Glass Jars - different bees are created with both of these methods.
 
