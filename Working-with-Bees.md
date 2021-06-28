@@ -4,7 +4,6 @@
 - [Other Sources](#other-sources)
 
 ***
-Credits to TemperedFool
 
 # Natural Bees
 
@@ -12,7 +11,7 @@ Natural Bees spawn in-world in specific biomes. Bee Nests will also spawn in the
 
 The following graphic shows the bees that naturally spawn in-world, where they spawn, and a key for the breeding/creation of other bees.
 
-![Bees1](https://user-images.githubusercontent.com/9543430/122689579-afb30280-d1f1-11eb-9060-f73c2a7447c8.png)
+![Bees1](https://user-images.githubusercontent.com/13169307/123658800-0b881780-d800-11eb-98eb-8757f0859087.png)
 
 # Bee Breeding and Mutation
 
