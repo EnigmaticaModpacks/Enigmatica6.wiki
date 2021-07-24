@@ -3,7 +3,6 @@
 - [Rosa Arcana](#rosa-arcana)
 - [Gourmaryllis](#gourmaryllis)
 - [Entropinnyum](#entropinnyum)
-    + [View from above:](#view-from-above-)
 - [Dandelifeon](#dandelifeon)
 ***
 Let's talk about mana, shall we? 
