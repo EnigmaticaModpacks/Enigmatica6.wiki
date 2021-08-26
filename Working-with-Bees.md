@@ -27,6 +27,6 @@ Nether Bees are created by having one bee mutate another; Alloy Bees are created
 
 # Crafting Bees
 
-Other bees that are mod-specific are generally produced by using the mod in question - there are currently bees for Botania, Nature’s Aura, Astral Sorcery, Blood Magic, and Tinker’s Construct. The best way to determine how these bees are made is via JEI. Check out recipes for either the spawn egg for the bee, or for Resourceful Bees Glass Jars - different bees are created with both of these methods.
+Other bees that are mod-specific are generally produced by using the mod in question - there are currently bees for Botania, Nature’s Aura, Astral Sorcery, Blood Magic, and Tinker’s Construct. The best way to determine how these bees are made is via JEI. Check out recipes for either the spawn egg for the bee, or for Resourceful Bees Glass Jars - different bees are created with both of these methods. The graphic below is NOT all inclusive - as new bees are made they may or may not make it on here in detail.
 
 <img width="1030" alt="image" src="https://user-images.githubusercontent.com/13169307/131031615-78277f70-057e-4091-8ae2-f2653d2b00d3.png">
