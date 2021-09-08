@@ -69,7 +69,7 @@ Next, the Pretty Pipe next to the Energizing Orb has both a High Extraction Modu
 See it in action: https://streamable.com/cs64x1
 
 ## Alternatives
-These are obviously not your only options, but they are among the simplest. You could, for instance, decide to go a little crazy and do all of this with PNC Drones or some wild Botania contraption. Those are beyond the scope of this article, but one other early game option can be found in Industrial Foregoing.
+These are obviously not your only options, but they are among the simplest. You could, for instance, decide to go a little crazy and do all of this with PNC Drones or some wild Botania contraption. Those are beyond the scope of this article, but another early game option can be found in Industrial Foregoing.
 
 ### The Setup
 
@@ -85,6 +85,7 @@ Here we replace the entire Pretty Pipes portion of the previous automation with 
 
 This should need little explanation at this point. The Upgrades themselves are installed on the Conveyor Belts by right clicking with the upgrade item. The extraction and insertion pull from the Orb and insert into the Interface, respectively. And the Detection Upgrade causes the belt it's installed in to emit Redstone when items pass over it. This triggers the pulse needed to send the next set from RS. 
 
+The downside to a setup like this is that the conveyor can only extract 4 items at a time, meaning for something like Nitro Crystals which give 16, it'll trigger the Redstone pulse 4 times. While this isn't ideal, it still manages to craft most other recipes without issue. Finding a way to extend the pulse, or indeed finding other methods with the mods at hand, is an exercise left to the reader.
 
 
 
