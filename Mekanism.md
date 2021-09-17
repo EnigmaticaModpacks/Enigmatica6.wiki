@@ -29,7 +29,7 @@ These values end up allowing a single PRC producing Ethylene at top speed to con
 
 The rate of production is slowed substantially, meaning that the PRC is only capable of producing enough to keep a GBG running at 0.5 mb/t. This gives nice consistent power while allowing ethylene to serve as a dense power storage medium. It still retains it's high burn rate if enough can be supplied, up to ~70k rf/t.
 
-The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce per PRC and burns for about 5.6k rf/t if burned as quickly as it is produced.
+The cost of production is brought up to help balance out the numbers while keeping the production speed reasonable. Overall, it costs about 2.4k rf/t to produce per PRC and burns for about 5.6k rf/t if burned as quickly as it is produced. About thirteen upgraded PRCs would be required to maintain the maximum burn rate of a single Gas Burning Generator.
 
 |                       | Output per 1000 mb (MFE) | Burst Rate (FE/t) |  Net Average Rate (FE/t) |
 |-----------------------|--------------------------|-------------------|----------|
