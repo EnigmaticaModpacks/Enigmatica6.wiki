@@ -29,7 +29,7 @@
     - [Enchanting](https://github.com/NillerMedDild/Enigmatica6/wiki/Enchanting)
     - [Ore Generation](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation)
     - [Quarrying and Automatic Mining](https://github.com/NillerMedDild/Enigmatica6/wiki/Quarrying-and-Automatic-Mining)
-
+- [Expert Tips and Tricks](https://github.com/NillerMedDild/Enigmatica6/wiki/Enigmatica-6-Expert:-Tips-and-Tricks-(WIP))
 
 
 
