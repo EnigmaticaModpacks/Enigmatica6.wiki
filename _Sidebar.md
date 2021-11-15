@@ -23,7 +23,7 @@
     - [PneumaticCraft: Safe Compressor Usage](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Safe-Compressor-Usage)
     - [PneumaticCraft: Heating and Cooling](https://github.com/NillerMedDild/Enigmatica6/wiki/PneumaticCraft:-Heating-and-Cooling)
     - [Powah: Automating the Energizing Orb](https://github.com/NillerMedDild/Enigmatica6/wiki/Powah:-Automating-the-Energizing-Orb)
-    = [Farmer's Delight: Automating Straw](https://github.com/NillerMedDild/Enigmatica6/wiki/Farmer's-Delight:-Straw-Automation)    
+    - [Farmer's Delight: Automating Straw](https://github.com/NillerMedDild/Enigmatica6/wiki/Farmer's-Delight:-Straw-Automation)    
 - [What Can Do...?](https://github.com/NillerMedDild/Enigmatica6/wiki/What-Can-Do...%3F)
     - [Mob Spawning](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Spawning)
     - [Mob Killing](https://github.com/NillerMedDild/Enigmatica6/wiki/Mob-Killing)
