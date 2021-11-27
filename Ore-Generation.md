@@ -9,6 +9,9 @@
     + [Immersive Engineering: Excavator](#immersive-engineering-excavator)
 ***
 
+# Automatic Gathering
+Note that some of these methods are best paired with automated mining covered [here](https://github.com/NillerMedDild/Enigmatica6/wiki/Quarrying-and-Automatic-Mining).
+
 ## Ore Generation
 
 Tired of toiling in the dirt attempting to eek out resources from the ground? Why not make someone else, or some _thing_ else do it for you? Below we'll discover some of the many ways of generating ores without getting your hands dirty. 
