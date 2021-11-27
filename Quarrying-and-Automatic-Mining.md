@@ -11,6 +11,9 @@
 
 ***
 
+### Ore Generation
+Note that some of these methods are best paired with automated ore generation covered [here](https://github.com/NillerMedDild/Enigmatica6/wiki/Ore-Generation).
+
 ## Quarrying and Automated Mining
 
 #### PneumaticCraft: Drone Quarry
