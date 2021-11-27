@@ -9,7 +9,7 @@
     + [Immersive Engineering: Excavator](#immersive-engineering-excavator)
 ***
 
-# Automatic Gathering
+### Automatic Gathering
 Note that some of these methods are best paired with automated mining covered [here](https://github.com/NillerMedDild/Enigmatica6/wiki/Quarrying-and-Automatic-Mining).
 
 ## Ore Generation
