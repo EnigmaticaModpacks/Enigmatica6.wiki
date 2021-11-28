@@ -3,7 +3,7 @@
     + [Resourceful Bees: BEES](#resourceful-bees-bees)
     + [Botania: Orechid](#botania-orechid)
     + [Astral Sorcery: Mineralis Ritual](#astral-sorcery-mineralis-ritual)
-    + [Nature's Aura: Powder of the Bountiful Core](#nature-s-aura-powder-of-the-bountiful-core)
+    + [Nature's Aura: Powder of the Bountiful Core](#natures-aura-powder-of-the-bountiful-core)
     + [Industrial Foregoing: Laser Drill](#industrial-foregoing-laser-drill)
     + [Occultism: Dimensional Mineshaft](#occultism-dimensional-mineshaft)
     + [Immersive Engineering: Excavator](#immersive-engineering-excavator)
