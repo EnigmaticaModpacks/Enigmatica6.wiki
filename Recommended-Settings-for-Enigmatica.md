@@ -72,6 +72,7 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 | Enigmatica 4                  |        4        |
 | Enigmatica 5                  |        6        |
 | Enigmatica 6                  |        5        |
+| Enigmatica 8                  |        4        |
 
 ***
 
