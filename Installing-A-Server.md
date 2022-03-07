@@ -26,7 +26,7 @@ We recommend the following settings in the `server.properties` file:
 ```properties
 allow-flight=true
 max-tick-time=300000
-level-type=terraforged
+level-type=terraforged:terraforged
 ```
 
 # Updating
